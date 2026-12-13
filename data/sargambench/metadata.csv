@@ -1,0 +1,1027 @@
+record_id,composition_title,language,raga,thaat,sequence_length,length_bucket,script_representation,source_url_present,thaat_source,thaat_confidence,thaat_original,normalization_unknown_count,register_collapses,reconstruction_status
+SB0001,राम का गुणगान,Sanskrit,Bilawal,Bilawal,6,short,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Kalyan,1,0,reconstructed_from_surviving_pairs_csv
+SB0002,अच्युतं केशवं,Sanskrit,Bilawal,Bilawal,12,medium,Devanagari+Latin (Sargam); lyric unavailable,1,inferred_nb_restricted,0.999137,,0,0,reconstructed_from_surviving_pairs_csv
+SB0003,हरे कृष्ण,Hindi,Bilawal,Bilawal,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999995,,0,0,reconstructed_from_surviving_pairs_csv
+SB0004,हरे कृष्ण,Hindi,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,1.0,,0,0,reconstructed_from_surviving_pairs_csv
+SB0005,हे शारदे माँ,Hindi,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Kalyan,0,0,reconstructed_from_surviving_pairs_csv
+SB0006,गायत्री मंत्र,Sanskrit,Kalyan,Kalyan,16,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Kalyan,0,0,reconstructed_from_surviving_pairs_csv
+SB0007,मीठे रस से भर यो री,Hindi,Khamaj,Khamaj,22,long,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0008,मेरा जीवन तेरी शरण।,Hindi,Bilawal,Bilawal,31,long,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Bhairavi,1,0,reconstructed_from_surviving_pairs_csv
+SB0009,इश्वर सत्य है,Hindi,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original+melody_repair,1.0,Bhairavi,0,0,reconstructed_from_surviving_pairs_csv
+SB0010,ओ पालनहारे  निर्गुण और न्यारे,Sanskrit,Bilawal,Bilawal,36,very_long,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0011,श्री कृष्ण  गोविन्द  हरे  मुरारी,Hindi,Bilawal,Bilawal,11,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0012,ॐ / जय / जगदी / श हरे,Sanskrit,Bilawal,Bilawal,10,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Khamaj,1,0,reconstructed_from_surviving_pairs_csv
+SB0013,नमामि ईश्वरं सचिदानन्द रूपम्,Hindi,Bilawal,Bilawal,13,medium,Devanagari+Latin (Sargam); lyric unavailable,1,inferred_nb_restricted,0.999948,,0,0,reconstructed_from_surviving_pairs_csv
+SB0014,राधारानी लगे,Hindi,Bilawal,Bilawal,24,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.75432,,0,0,reconstructed_from_surviving_pairs_csv
+SB0015,राधे किशोरी दया करो,Hindi,Khamaj,Khamaj,27,long,Devanagari+Latin (Sargam); lyric unavailable,1,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0016,राधा कृष्ण,Hindi,Bhairavi,Bhairavi,19,long,Devanagari+Latin (Sargam); lyric unavailable,1,original+melody_repair,1.0,Bhairavi,0,0,reconstructed_from_surviving_pairs_csv
+SB0017,आरती कुंज की बिहारी,Hindi,Khamaj,Khamaj,28,long,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Bhairavi,0,0,reconstructed_from_surviving_pairs_csv
+SB0018,राम का गुणगान करिये हार्मोनियम नोट्स,Hindi,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,1,original+melody_repair,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0019,पकड़ लो हाथ बनवारी,Hindi,Kafi,Kafi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original+melody_repair,1.0,Kafi,0,0,reconstructed_from_surviving_pairs_csv
+SB0020,बिगड़ी मेरी बना दे देवी,Hindi,Khamaj,Khamaj,27,long,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0021,मैनु राती नींद ना आये-हरबंस लाल बंसी-दर्पण ऑडियो की पेशकश,Hindi,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Bilawal,3,0,reconstructed_from_surviving_pairs_csv
+SB0022,ऐसी लगी लगन मीरा हो गई मगन,Hindi,Bhairav,Bhairav,20,long,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0023,श्याम चंदा है श्यामा चकोरी,Hindi,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0024,श्यामा प्रीत में तोसे लगा बैठा हूँ,Hindi,Asavari,Asavari,22,long,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0025,हारा हूँ बाबा पर तुझपे भरोस है,Hindi,Kafi,Kafi,21,long,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Kafi,0,0,reconstructed_from_surviving_pairs_csv
+SB0026,शिव कैलाशों के वासी,Hindi,Bilawal,Bilawal,12,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0027,यशोमती मैया से बोले नंदलाला,Hindi,Khamaj,Khamaj,29,long,Devanagari+Latin (Sargam); lyric unavailable,1,original+melody_repair,1.0,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0028,ओ बड़ी देर भई  नंद लाला,Hindi,Khamaj,Khamaj,16,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Kafi,0,0,reconstructed_from_surviving_pairs_csv
+SB0029,हनुमान चालीस,Hindi,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Kafi,0,0,reconstructed_from_surviving_pairs_csv
+SB0030,घर में  पधारो गजाननजी,Hindi,Kalyan,Kalyan,13,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Kafi,0,0,reconstructed_from_surviving_pairs_csv
+SB0031,अयि गिरि  नन्दिनि,Sanskrit,Bhairav,Bhairav,16,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0032,एक  राधा  एक मीरा,Hindi,Asavari,Asavari,27,long,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Bhairavi,0,0,reconstructed_from_surviving_pairs_csv
+SB0033,राम तुम बड़े,Hindi,Khamaj,Khamaj,13,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Bhairavi,0,0,reconstructed_from_surviving_pairs_csv
+SB0034,मेरी विनती यही राधा रानी,Hindi,Asavari,Asavari,13,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Kafi,0,0,reconstructed_from_surviving_pairs_csv
+SB0035,मेरे प्यारे सतगुरु जी”,Hindi,Bhairavi,Bhairavi,28,long,Devanagari+Latin (Sargam); lyric unavailable,1,original+melody_repair,1.0,Bhairavi,0,0,reconstructed_from_surviving_pairs_csv
+SB0036,अम्बे  तू है जगदम्बे,Hindi,Kafi,Kafi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Bhairavi,0,0,reconstructed_from_surviving_pairs_csv
+SB0037,जय गणेश देवा,Hindi,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0038,गुरु गोविन्द दोऊ खड़े,Hindi,Kafi,Kafi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Kafi,1,0,reconstructed_from_surviving_pairs_csv
+SB0039,रघुपति राघव,Hindi,Khamaj,Khamaj,17,long,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Bhairavi,0,0,reconstructed_from_surviving_pairs_csv
+SB0040,मैं तो आरती उतारु,Hindi,Bhairavi,Bhairavi,26,long,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Bhairavi,0,0,reconstructed_from_surviving_pairs_csv
+SB0041,सुखकर्ता दुःखहर्ता,Sanskrit,Bilawal,Bilawal,14,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0042,मेरा आपकी कृपा,Hindi,Khamaj,Khamaj,26,long,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Bhairavi,2,0,reconstructed_from_surviving_pairs_csv
+SB0043,सतगुरु चरण टहल नित करिए,Hindi,Bilawal,Bilawal,22,long,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0044,मो हे पनघट,Hindi,Kafi,Kafi,28,long,Devanagari+Latin (Sargam); lyric unavailable,1,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0045,शिव  कैलाशों   के   वासी,Hindi,Bilawal,Bilawal,12,medium,Devanagari+Latin (Sargam); lyric unavailable,1,inferred_nb_restricted,0.999997,,0,0,reconstructed_from_surviving_pairs_csv
+SB0046,क्या वो करेगा लेके,Hindi,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,1,inferred_nb_restricted,0.999973,,1,0,reconstructed_from_surviving_pairs_csv
+SB0047,गाइये  गणपति जग  वंदन,Sanskrit,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,1,inferred_nb_restricted,0.96422,,0,0,reconstructed_from_surviving_pairs_csv
+SB0048,बिना गुरु की कृपा,Hindi,Khamaj,Khamaj,22,long,Devanagari+Latin (Sargam); lyric unavailable,1,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0049,हर  हर  शंभु,Hindi,Kafi,Kafi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,1,inferred_nb_restricted,0.936982,,2,0,reconstructed_from_surviving_pairs_csv
+SB0050,यशो  मती  मैया से,Hindi,Bhairavi,Bhairavi,20,long,Devanagari+Latin (Sargam); lyric unavailable,1,inferred_nb_unconstrained+melody_repair,0.997012,,0,0,reconstructed_from_surviving_pairs_csv
+SB0051,ज्योति  तुम्हारी,Hindi,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,1,original+melody_repair,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0052,लेने आजा खाटूवाले रींगस के उस मोड़ पे,Hindi,Kafi,Kafi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Kafi,0,0,reconstructed_from_surviving_pairs_csv
+SB0053,ॐ नमः शिवाय मंत्र जाप,Sanskrit,Khamaj,Khamaj,17,long,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0054,श्री राम चंद्र कृपालु भजमन,Sanskrit,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Bhairavi,0,0,reconstructed_from_surviving_pairs_csv
+SB0055,मेरे  बांके  बिहारी  लाल,Hindi,Bilawal,Bilawal,14,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Bilawal,2,0,reconstructed_from_surviving_pairs_csv
+SB0056,ऊंचा है भवन ऊंचा मंदिर,Hindi,Bilawal,Bilawal,14,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Bilawal,2,0,reconstructed_from_surviving_pairs_csv
+SB0057,श्री मन  नारायण  नारायण हरि  हरि,Sanskrit,Bhairavi,Bhairavi,17,long,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Bhairavi,0,0,reconstructed_from_surviving_pairs_csv
+SB0058,अली री  मोहे  लागे  वृंदा  वन  नीको,Hindi,Asavari,Asavari,21,long,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Kafi,0,0,reconstructed_from_surviving_pairs_csv
+SB0059,मंगल भवन अमंगल हा री,Hindi,Bhairavi,Bhairavi,36,very_long,Devanagari+Latin (Sargam); lyric unavailable,1,original+melody_repair,1.0,Bhairavi,0,0,reconstructed_from_surviving_pairs_csv
+SB0060,हे  मेरे  गुरुदेव  करुणा,Hindi,Asavari,Asavari,16,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Bhairavi,0,0,reconstructed_from_surviving_pairs_csv
+SB0061,राधे राधे बोल श्याम आएंगे,Hindi,Kafi,Kafi,18,long,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Kafi,0,0,reconstructed_from_surviving_pairs_csv
+SB0062,सुन्दर लाला नन्द दुलाला,Hindi,Kafi,Kafi,18,long,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Kafi,0,0,reconstructed_from_surviving_pairs_csv
+SB0063,पायो जी  मैंने  राम  रतन,Hindi,Kalyan,Kalyan,24,long,Devanagari+Latin (Sargam); lyric unavailable,1,original+melody_repair,1.0,Kalyan,0,0,reconstructed_from_surviving_pairs_csv
+SB0064,छोटी  छोटी  गैया  छोटे  छोटे  ग्वाल,Hindi,Kafi,Kafi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Kafi,1,0,reconstructed_from_surviving_pairs_csv
+SB0065,हमारे  सथ श्री  रघुनाथ,Hindi,Bilawal,Bilawal,25,long,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0066,"राम को  देख कर  श्री जनक  नंदिनी,",Hindi,Bilawal,Bilawal,20,long,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0067,नमामीश्वरं सच्चिदानन्दरूपं लसत्कुण्डलं गोकुले भ्राजमानम्,Sanskrit,Bilawal,Bilawal,14,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0068,ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्,Sanskrit,Bhairavi,Bhairavi,22,long,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Bhairavi,0,0,reconstructed_from_surviving_pairs_csv
+SB0069,भोले  ओ  भोले,Hindi,Bhairavi,Bhairavi,26,long,Devanagari+Latin (Sargam); lyric unavailable,1,original+melody_repair,1.0,Bhairavi,0,0,reconstructed_from_surviving_pairs_csv
+SB0070,नमामीश्वरं सच्चिदानन्दरूपं लसत्कुण्डलं गोकुले भ्राजमानम्,Sanskrit,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Kalyan,0,0,reconstructed_from_surviving_pairs_csv
+SB0071,दूर  से आया  बाबा  धाम,Hindi,Asavari,Asavari,23,long,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Kafi,1,0,reconstructed_from_surviving_pairs_csv
+SB0072,सुख के सब सथी,Hindi,Asavari,Asavari,32,long,Devanagari+Latin (Sargam); lyric unavailable,1,original+profile_repair,0.5,Bhairavi,1,0,reconstructed_from_surviving_pairs_csv
+SB0073,हम कथा सुनाते राम सकल गुण धाम की,Hindi,Bilawal,Bilawal,14,medium,Devanagari+Latin (Sargam); lyric unavailable,1,inferred_nb_restricted,0.931104,,0,0,reconstructed_from_surviving_pairs_csv
+SB0074,मीठे रस से भरो राधा रानी लागे हार्मोनियम,Hindi,Bilawal,Bilawal,8,short,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0075,मीठे रस से भरो राधा रानी लागे हार्मोनियम,Hindi,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0076,मेरा  जीवन तेरी शरण,Sanskrit,Bilawal,Bilawal,13,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0077,सत्यम शिवम सुन्दरम,Hindi,Bilawal,Bilawal,14,medium,Devanagari+Latin (Sargam); lyric unavailable,1,original+melody_repair,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0078,सजन रे झूठ मत बोलो सरगम ​​नोट्स तीसरी कसम,Hindi,Bilawal,Bilawal,13,medium,Devanagari+Latin (Sargam); lyric unavailable,1,inferred_nb_restricted,0.99983,,4,0,reconstructed_from_surviving_pairs_csv
+SB0079,गुरु गोविंद दोहे सरगम ​​नोट्स Hindi     में कबीर दोहे जुबिन नौटियाल,Sanskrit,Kafi,Kafi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,1,inferred_nb_restricted,0.00278,,0,0,reconstructed_from_surviving_pairs_csv
+SB0080,ॐ गन गणपतए नमो नमः,Hindi,Bilawal,Bilawal,10,medium,Devanagari+Latin (Sargam); lyric unavailable,1,inferred_nb_restricted,0.843292,,0,0,reconstructed_from_surviving_pairs_csv
+SB0081,बप्पा,Hindi,Bilawal,Bilawal,5,short,Devanagari+Latin (Sargam); lyric unavailable,1,inferred_nb_restricted,0.966848,,0,0,reconstructed_from_surviving_pairs_csv
+SB0082,सईं तेरी याद महा सुखदाई,Hindi,Asavari,Asavari,30,long,Devanagari+Latin (Sargam); lyric unavailable,1,inferred_nb_unconstrained+melody_repair,0.877143,,0,0,reconstructed_from_surviving_pairs_csv
+SB0083,इतनी शक्ति हमें देना दाता,Hindi,Bilawal,Bilawal,7,short,Devanagari+Latin (Sargam); lyric unavailable,1,inferred_nb_restricted,0.671581,,0,0,reconstructed_from_surviving_pairs_csv
+SB0084,रघुपति राघव राजा राम,Hindi,Bilawal,Bilawal,7,short,Devanagari+Latin (Sargam); lyric unavailable,1,inferred_nb_restricted,0.666468,,0,0,reconstructed_from_surviving_pairs_csv
+SB0085,ॐ जय जगदीश हरे आरती,Hindi,Bilawal,Bilawal,8,short,Devanagari+Latin (Sargam); lyric unavailable,1,inferred_nb_restricted,0.326869,,2,0,reconstructed_from_surviving_pairs_csv
+SB0086,"सुबह सवेरे लेकर तेरा नाम प्रभु,",Sanskrit,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,1,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0087,"श्रीमन नारायण नारायण हरि हरि,",Hindi,Bilawal,Bilawal,7,short,Devanagari+Latin (Sargam); lyric unavailable,1,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0088,"सजा दो घर को गुलशन स,",Hindi,Kalyan,Kalyan,17,long,Devanagari+Latin (Sargam); lyric unavailable,1,inferred_nb_unconstrained+melody_repair,0.935647,,0,0,reconstructed_from_surviving_pairs_csv
+SB0089,"जय राधा माधव जय कुञ्ज बिहारी,",Hindi,Kafi,Kafi,21,long,Devanagari+Latin (Sargam); lyric unavailable,1,inferred_nb_restricted,0.999929,,0,0,reconstructed_from_surviving_pairs_csv
+SB0090,"गोविंद मेरो है गोपाल मेरो है,",Hindi,Bilawal,Bilawal,7,short,Devanagari+Latin (Sargam); lyric unavailable,1,inferred_nb_restricted,0.926765,,0,0,reconstructed_from_surviving_pairs_csv
+SB0091,"मेरो राधा रमण गिरधारी,",Hindi,Bilawal,Bilawal,13,medium,Devanagari+Latin (Sargam); lyric unavailable,1,inferred_nb_restricted,0.999988,,0,0,reconstructed_from_surviving_pairs_csv
+SB0092,तुम ढूंढो मुझे गोपाल,Hindi,Asavari,Asavari,17,long,Devanagari+Latin (Sargam); lyric unavailable,1,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0093,"कौन है वो, कौन है वो",Sanskrit,Bhairavi,Bhairavi,9,medium,Devanagari+Latin (Sargam); lyric unavailable,1,inferred_nb_restricted,0.988411,,0,0,reconstructed_from_surviving_pairs_csv
+SB0094,नमो नमो जी शंकरा,Hindi,Bilawal,Bilawal,8,short,Devanagari+Latin (Sargam); lyric unavailable,1,inferred_nb_restricted,0.975803,,0,0,reconstructed_from_surviving_pairs_csv
+SB0095,शिव समा रहे मुझमें,Hindi,Poorvi,Poorvi,8,short,Devanagari+Latin (Sargam); lyric unavailable,1,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0096,जय जय कारा,Hindi,Khamaj,Khamaj,10,medium,Devanagari+Latin (Sargam); lyric unavailable,1,rule_unique,0.9,,9,0,reconstructed_from_surviving_pairs_csv
+SB0097,मेरे पास रहना कान्हा सदा के लिए,Hindi,Asavari,Asavari,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0098,नमस्ते नरसिंहाय,Sanskrit,Bilawal,Bilawal,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0099,हिरण्यकशिपोर्वक्षः,Sanskrit,Bilawal,Bilawal,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0100,दामोदर अष्टकम्,Sanskrit,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.602852,,0,0,reconstructed_from_surviving_pairs_csv
+SB0101,हरे कृष्ण,Hindi,Kafi,Kafi,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.944322,,0,0,reconstructed_from_surviving_pairs_csv
+SB0102,राधिका दुलारी,Hindi,Bilawal,Bilawal,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.925631,,0,0,reconstructed_from_surviving_pairs_csv
+SB0103,तेरे द्वार का भिखारी,Hindi,Bilawal,Bilawal,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.925631,,0,0,reconstructed_from_surviving_pairs_csv
+SB0104,ओ कान्हा बिनती सुनो,Hindi,Bhairavi,Bhairavi,7,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0105,हरे कृष्ण,Hindi,Bhairavi,Bhairavi,4,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0106,हरे कृष्ण हरे कृष्ण,Hindi,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.991484,,1,0,reconstructed_from_surviving_pairs_csv
+SB0107,नन्द के आनंद भयो,Hindi,Bilawal,Bilawal,7,short,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.980052,,0,0,reconstructed_from_surviving_pairs_csv
+SB0108,हरे कृष्ण हरे कृष्ण,Hindi,Bilawal,Bilawal,7,short,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.980052,,0,0,reconstructed_from_surviving_pairs_csv
+SB0109,हरे कृष्ण,Hindi,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999958,,0,0,reconstructed_from_surviving_pairs_csv
+SB0110,मेरे तो गिरधर गोपाल दूसरो न कोई,Hindi,Bilawal,Bilawal,25,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,1.0,,2,0,reconstructed_from_surviving_pairs_csv
+SB0111,मुरली मनोहर श्री कृष्ण कन्हैया,Hindi,Bilawal,Bilawal,26,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,5,0,reconstructed_from_surviving_pairs_csv
+SB0112,बंसी वाले को देखो,Hindi,Bilawal,Bilawal,22,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999758,,12,0,reconstructed_from_surviving_pairs_csv
+SB0113,श्याम तेरी बंसी पुकारे राधा नाम,Hindi,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0114,मोहे रंग दो लाल,Hindi,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0115,मेरे तो गिरधर गोपाल दूसरो न कोई,Hindi,Bilawal,Bilawal,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.996799,,0,0,reconstructed_from_surviving_pairs_csv
+SB0116,पकड़ लो हाथ बनवारी,Hindi,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,same_title+profile_repair,0.5,,0,0,reconstructed_from_surviving_pairs_csv
+SB0117,ऐसी लगी लगन मीरा हो गई मगन,Hindi,Bilawal,Bilawal,10,medium,Devanagari+Latin (Sargam); lyric unavailable,0,same_title,0.95,,0,0,reconstructed_from_surviving_pairs_csv
+SB0118,छोटी छोटी गैया छोटे छोटे ग्वाल,Hindi,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0119,सुन्दर लाला नन्द दुलाला,Hindi,Bilawal,Bilawal,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,same_title+profile_repair,0.5,,0,0,reconstructed_from_surviving_pairs_csv
+SB0120,राधे किशोरी दया करो,Hindi,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0121,राधे राधे बोल श्याम आएंगे,Hindi,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,same_title+profile_repair,0.5,,0,0,reconstructed_from_surviving_pairs_csv
+SB0122,मो हे पनघट पे नन्दलाल छेड़ गयो,Hindi,Kafi,Kafi,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.589436,,0,0,reconstructed_from_surviving_pairs_csv
+SB0123,अली री मोहे लागे वृंदावन नीको,Hindi,Bilawal,Bilawal,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0124,मेरा जीवन तेरी शरण,Hindi,Bhairavi,Bhairavi,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0125,ओ श्याम तेरी बंसी की धुन,Hindi,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0126,राधे तू मेरे सग चल,Hindi,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.993044,,0,0,reconstructed_from_surviving_pairs_csv
+SB0127,नंदलाला गोपाल तेरी लीला न्यारी,Hindi,Bhairavi,Bhairavi,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0128,मुरली की तान सुहानी,Hindi,Bilawal,Bilawal,10,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999716,,0,0,reconstructed_from_surviving_pairs_csv
+SB0129,"कान्हा रे, माखन चोरी कर ले",Hindi,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999916,,0,0,reconstructed_from_surviving_pairs_csv
+SB0130,मोरे मन बसो श्याम,Hindi,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.997528,,0,0,reconstructed_from_surviving_pairs_csv
+SB0131,तुम बिन कौन सहारा प्यारे,Hindi,Bhairavi,Bhairavi,7,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0132,गोपी मन मोहना,Hindi,Bhairavi,Bhairavi,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0133,तेरे नैना मद भरे,Hindi,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0134,श्री वृंदावन धाम प्यारा,Hindi,Bilawal,Bilawal,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.998924,,0,0,reconstructed_from_surviving_pairs_csv
+SB0135,गोकुल में बजे बंसी,Hindi,Bilawal,Bilawal,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0136,मन मोहन तुम बिन मैं अधूरी,Hindi,Bhairavi,Bhairavi,7,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0137,राधा नाम सुखदाई,Hindi,Bhairavi,Bhairavi,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0138,श्याम सुंदर राधा के प्यारे,Hindi,Bilawal,Bilawal,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0139,तेरी मुरली ने सबको रुलाया,Hindi,Bhairavi,Bhairavi,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0140,नंदलाल मेरे मन बसो,Hindi,Bilawal,Bilawal,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.795772,,0,0,reconstructed_from_surviving_pairs_csv
+SB0141,मनवा लागा मोहन से,Hindi,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999417,,0,0,reconstructed_from_surviving_pairs_csv
+SB0142,घनश्याम सुंदर रूप तुम्हारा,Hindi,Bilawal,Bilawal,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.996799,,0,0,reconstructed_from_surviving_pairs_csv
+SB0143,कान्हा तोरी बंसी बाजे,Hindi,Bhairavi,Bhairavi,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0144,वैष्णव जन तो तेने कहिये,Hindi,Kafi,Kafi,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999998,,0,0,reconstructed_from_surviving_pairs_csv
+SB0145,नरहरि के गुण गावो,Sanskrit,Bhairavi,Bhairavi,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0146,हरि नाम प्रेम रस बरसे,Hindi,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0147,भजो रे मन गोविन्द नाम,Hindi,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.993044,,0,0,reconstructed_from_surviving_pairs_csv
+SB0148,हरि बोल हरि बोल,Hindi,Bilawal,Bilawal,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.921827,,0,0,reconstructed_from_surviving_pairs_csv
+SB0149,"नरोत्तमदास कहे, हरि हरि",Bengali,Bilawal,Bilawal,10,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.919883,,0,0,reconstructed_from_surviving_pairs_csv
+SB0150,तिनो लोक में राम नाम सत्य,Bengali,Todi,Todi,7,short,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.891659,,0,0,reconstructed_from_surviving_pairs_csv
+SB0151,हरि हरि नाम मंत्र जपो,Hindi,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0152,हरे राम हरे राम राधे श्याम,Sanskrit,Bilawal,Bilawal,7,short,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.613686,,0,0,reconstructed_from_surviving_pairs_csv
+SB0153,श्री गुरु चरण पद्म,Sanskrit,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0154,नम ओ विष्णुपादाय कृष्णप्रेष्ठाय भू–तले,Bengali,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0155,परम करुणा पाहि दोई जन,Sanskrit,Kalyan,Kalyan,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.771159,,0,0,reconstructed_from_surviving_pairs_csv
+SB0156,निताई पद कमल,Bengali,Kafi,Kafi,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0157,यशोमती–नंदन,Bengali,Asavari,Asavari,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.755257,,0,0,reconstructed_from_surviving_pairs_csv
+SB0158,हरी हरो,Hindi,Bhairavi,Bhairavi,7,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0159,जय जय गौरचांदेर आरती,Bengali,Poorvi,Poorvi,4,short,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.796073,,0,0,reconstructed_from_surviving_pairs_csv
+SB0160,राधा कृष्ण प्राण मोर,Bengali,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0161,भक्ति विनोद ठाकुर,Bengali,Bhairavi,Bhairavi,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0162,अमर जीवन सदे पापेर कारण,Bengali,Bhairavi,Bhairavi,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0163,एमन दुरमति ससरे पड़िया,Bengali,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0164,जिव जाएन निज–दोषे,Bengali,Kafi,Kafi,10,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.951839,,0,0,reconstructed_from_surviving_pairs_csv
+SB0165,गौरांगा बोले नाम लो रे भाई,Bengali,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.993,,0,0,reconstructed_from_surviving_pairs_csv
+SB0166,निताई गुनमानी अमर,Bengali,Kafi,Kafi,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.951839,,0,0,reconstructed_from_surviving_pairs_csv
+SB0167,जय जय गौर हरि,Bengali,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.319278,,0,0,reconstructed_from_surviving_pairs_csv
+SB0168,कृष्ण हो तेरे नाम पे जान दूँ,Bengali,Kalyan,Kalyan,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0169,गोरा प्रेम को रंग भरे,Hindi,Bhairavi,Bhairavi,7,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0170,श्री रूप मंजरी पदा,Hindi,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0171,हरे नाम हरे नाम हरे नाम एव केवलम्,Sanskrit,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0172,राधे राधे बरसने वाली राधे,Sanskrit,Khamaj,Khamaj,27,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0173,निताई गुनमानी अमर,Hindi,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0174,जय जय गौरचांदेर आरती,Bengali,Bhairavi,Bhairavi,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0175,ओहे वैष्णव ठाकुर दया सगर,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0176,राधा नाम सुखदाई,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.859613,,0,0,reconstructed_from_surviving_pairs_csv
+SB0177,गोविन्द बोलो हरि गोपाल बोलो,Hindi,Khamaj,Khamaj,22,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0178,गौरांग बोलो निताई बोलो,Hindi,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0179,श्री गुरु चरण पद्म,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.859613,,0,0,reconstructed_from_surviving_pairs_csv
+SB0180,भजो रे मन गोविन्द नाम,Sanskrit,Khamaj,Khamaj,22,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0181,हरि हरि बोलो,Hindi,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0182,राधा गोविन्द मिलन हो जाए,Hindi,Khamaj,Khamaj,24,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0183,मोरे श्याम सुनो मेरी बिनती,Hindi,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999464,,0,0,reconstructed_from_surviving_pairs_csv
+SB0184,जपहु रे मन हरे कृष्ण हरे राम,Hindi,Bhairavi,Bhairavi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0185,श्री रूप मंजरी पदा,Sanskrit,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.998465,,0,0,reconstructed_from_surviving_pairs_csv
+SB0186,गौर प्रेम रस बरसे,Sanskrit,Kafi,Kafi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.985683,,0,0,reconstructed_from_surviving_pairs_csv
+SB0187,जय निताई गौर,Hindi,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0188,श्री कृष्ण चैतन्य प्रभु नित्यानंद,Bengali,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0189,राधे जपो राधे जपो राधे राधे,Hindi,Kafi,Kafi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.998635,,0,0,reconstructed_from_surviving_pairs_csv
+SB0190,हरे कृष्ण हरे कृष्ण हरे हरे,Hindi,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0191,गौर निताई दयाल दुई जन,Sanskrit,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999946,,0,0,reconstructed_from_surviving_pairs_csv
+SB0192,दया करो सीतापति भवभय हरो,Bengali,Bhairavi,Bhairavi,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0193,हरी हरी बिफले जनम गेलो,Sanskrit,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0194,नदिया नगर भजे निताई गौर नाम,Bengali,Asavari,Asavari,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.967272,,0,0,reconstructed_from_surviving_pairs_csv
+SB0195,जय श्री गौर सुंदर,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0196,दास तव विस्मरण न जाय,Sanskrit,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0197,श्री कृष्ण चैतन्य प्रभु दया करो मोरे,Bengali,Asavari,Asavari,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.825747,,0,0,reconstructed_from_surviving_pairs_csv
+SB0198,निताई पद कमल कोर आश्रय,Bengali,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.993,,0,0,reconstructed_from_surviving_pairs_csv
+SB0199,राधा रमण हरि गोविन्द जपो,Hindi,Bhairavi,Bhairavi,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0200,गोरा पाही नामे प्रेम दिये,Bengali,Asavari,Asavari,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.833825,,0,0,reconstructed_from_surviving_pairs_csv
+SB0201,भज हु रे मन श्री नंदनंदन,Hindi,Asavari,Asavari,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.94651,,0,0,reconstructed_from_surviving_pairs_csv
+SB0202,गौरांग महाप्रभु जय जय जय,Bengali,Bilawal,Bilawal,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0203,श्री गुरु कृपा हि केवलं,Sanskrit,Bhairavi,Bhairavi,10,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0204,कृष्ण कहां मिलेंगे राधे रानी के बिन,Hindi,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999937,,0,0,reconstructed_from_surviving_pairs_csv
+SB0205,जय सच्चिदानंद गौर हरि,Bengali,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0206,नित्यानंद माधुरी आनंद,Bengali,Asavari,Asavari,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.966866,,0,0,reconstructed_from_surviving_pairs_csv
+SB0207,गोविंद नाम लियो मन मेरे,Hindi,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0208,जय राधा माधव जय कुंज बिहारी,Hindi,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0209,दामोदर अष्टकम,Sanskrit,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.602852,,0,0,reconstructed_from_surviving_pairs_csv
+SB0210,राधे श्याम मिलन की आस,Hindi,Asavari,Asavari,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0211,श्याम तेरी बंसी बजे,Hindi,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0212,नंदलाल मोहे दरस दिखाओ,Hindi,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0213,राधे गोविंद प्यारे प्यारे,Hindi,Bhairavi,Bhairavi,10,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0214,हरि बोल रे मन हरि बोल,Bengali,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0215,गौरांग नाम ले लो रे,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0216,गोविंद दामोदर माधवेति,Sanskrit,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0217,जय जय श्री राधे,Hindi,Bhairavi,Bhairavi,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0218,भजो गोविंद नाम रे,Sanskrit,Bilawal,Bilawal,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.742834,,0,0,reconstructed_from_surviving_pairs_csv
+SB0219,दामोदर करुणा सगर,Sanskrit,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.602852,,0,0,reconstructed_from_surviving_pairs_csv
+SB0220,भजु हूँ गोविंद गुपाल,Hindi,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0221,निताई गौर प्रेमानंद,Bengali,Asavari,Asavari,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.95084,,0,0,reconstructed_from_surviving_pairs_csv
+SB0222,माधव मुरारी गान करूँ,Hindi,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0223,राधा प्यारी राधे राधे,Hindi,Asavari,Asavari,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0224,जय जय श्री नित्यानंद,Bengali,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.996865,,0,0,reconstructed_from_surviving_pairs_csv
+SB0225,हरि दिन तो गैलो सध्या बेला,Bengali,Bhairavi,Bhairavi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0226,राधे तू मेरे सग चलना,Hindi,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0227,निताई गौर हरि बोलो रे,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999055,,0,0,reconstructed_from_surviving_pairs_csv
+SB0228,राधा नाम अमृत बानी,Hindi,Bhairavi,Bhairavi,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0229,राधे कृष्ण बोलो मन,Hindi,Asavari,Asavari,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0230,गौर हरि बोल रे भाई,Bengali,Bilawal,Bilawal,10,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0231,राधे श्याम मोहे छू लेना,Hindi,Bhairavi,Bhairavi,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0232,जय नंदनंदन श्याम सुंदर,Hindi,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0233,भज मन गोविंद नाम,Hindi,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.993044,,0,0,reconstructed_from_surviving_pairs_csv
+SB0234,राधे तेरी सुध ले शाम,Hindi,Bhairavi,Bhairavi,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0235,जय गौर निताई जय गौर निताई,Bengali,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.319278,,0,0,reconstructed_from_surviving_pairs_csv
+SB0236,हरि हरि बोलो नाम लो रे भाई,Bengali,Bilawal,Bilawal,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0237,श्याम तेरी बंसी की धुन,Hindi,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0238,भक्तिविनोद डाके,Bengali,Bhairavi,Bhairavi,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0239,भजो निताई गौर राधे श्याम,Bengali,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.319278,,0,0,reconstructed_from_surviving_pairs_csv
+SB0240,राधा रानी के नाम,Hindi,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0241,गौर पाहि नामे प्रेम दिये,Bengali,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999999,,0,0,reconstructed_from_surviving_pairs_csv
+SB0242,नित्यानंद राय की जय,Bengali,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.971984,,0,0,reconstructed_from_surviving_pairs_csv
+SB0243,श्याम सुंदर माधव मोहन,Hindi,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999914,,0,0,reconstructed_from_surviving_pairs_csv
+SB0244,गौरांग गौरांग नाम लो,Bengali,Bilawal,Bilawal,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0245,हरि नाम अमृत प्रवाह,Bengali,Khamaj,Khamaj,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.629305,,0,0,reconstructed_from_surviving_pairs_csv
+SB0246,गोविंद दामोदर माधव,Sanskrit,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.872313,,0,0,reconstructed_from_surviving_pairs_csv
+SB0247,राधे श्याम की आरती,Hindi,Bhairavi,Bhairavi,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.968187,,0,0,reconstructed_from_surviving_pairs_csv
+SB0248,जय श्री गोविंद जय श्री गोपाल,Hindi,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0249,हरि दास ठाकुर नाम जपो,Bengali,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0250,राधे श्याम सुनो बिनती,Hindi,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.937584,,0,0,reconstructed_from_surviving_pairs_csv
+SB0251,जय जय श्री निताई गौर,Bengali,Bhairavi,Bhairavi,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0252,हरि नाम लो हरि नाम लो,Sanskrit,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.85606,,0,0,reconstructed_from_surviving_pairs_csv
+SB0253,राधा रमण गौर हरि बोलो,Bengali,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0254,गौरांग नामे रंग लागे,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0255,जय श्याम सुंदर प्रिय राधा के,Hindi,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.937584,,0,0,reconstructed_from_surviving_pairs_csv
+SB0256,राधे श्याम राधे श्याम बोलो,Hindi,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0257,जय जय गौरांग जय जय निताई,Bengali,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.993765,,0,0,reconstructed_from_surviving_pairs_csv
+SB0258,भक्ति विनोद गाई निताई नाम,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.971984,,0,0,reconstructed_from_surviving_pairs_csv
+SB0259,राधे श्याम मोर मन मोहन,Hindi,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0260,जय जय गोविंद गोपीनाथ,Hindi,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0261,निताई गौर चंद जय जय जय,Bengali,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.971984,,0,0,reconstructed_from_surviving_pairs_csv
+SB0262,राधे श्याम रसिया,Hindi,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0263,भजु गोविंद नाम भजु गोपाल,Hindi,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0264,कृष्ण नाम रसना में बस जाए,Hindi,Bhairavi,Bhairavi,10,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0265,राधे राधे नाम जपो रे भाई,Hindi,Bhairavi,Bhairavi,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0266,नंदलाला श्याम सुंदर मोहन,Hindi,Bilawal,Bilawal,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0267,राधे श्याम की धुन लगे,Hindi,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0268,जय जय गौर हरि जय जय निताई,Bengali,Bilawal,Bilawal,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.55899,,0,0,reconstructed_from_surviving_pairs_csv
+SB0269,श्याम सुंदर मेरे मन मोहन,Hindi,Asavari,Asavari,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0270,श्रीराम जय राम जय जय राम,Hindi,Bhairavi,Bhairavi,5,short,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.727222,,0,0,reconstructed_from_surviving_pairs_csv
+SB0271,राधे श्याम राधे श्याम,Hindi,Bilawal,Bilawal,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.92398,,1,0,reconstructed_from_surviving_pairs_csv
+SB0272,गोविंद जय जय गोपाल जय जय,Hindi,Kafi,Kafi,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.992818,,0,0,reconstructed_from_surviving_pairs_csv
+SB0273,हरि नाम की माला जपो,Hindi,Bhairavi,Bhairavi,10,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0274,गुरु कृपा करो हे प्रभु,Hindi,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.993044,,0,0,reconstructed_from_surviving_pairs_csv
+SB0275,रघुपति राघव राजा राम,Hindi,Bhairavi,Bhairavi,6,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0276,जय निताई गौर हरि बोल,Bengali,Bilawal,Bilawal,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.55899,,0,0,reconstructed_from_surviving_pairs_csv
+SB0277,राधा नाम रस बरसे,Hindi,Bhairavi,Bhairavi,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0278,जय हनुमान ज्ञान गुण सगर,Hindi,Bilawal,Bilawal,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0279,हरे गोविंद गोपाल कृष्ण मुरारी,Hindi,Bilawal,Bilawal,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.92398,,1,0,reconstructed_from_surviving_pairs_csv
+SB0280,भज मन राम नाम सुखदाई,Hindi,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0281,गोरा पाही नामे प्रेम दिये,Bengali,Kafi,Kafi,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.933557,,0,0,reconstructed_from_surviving_pairs_csv
+SB0282,जय गणेश देवा,Hindi,Bilawal,Bilawal,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,same_title,0.95,,0,0,reconstructed_from_surviving_pairs_csv
+SB0283,भक्ति विनोद थाकुर डाके,Bengali,Todi,Todi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.9234,,0,0,reconstructed_from_surviving_pairs_csv
+SB0284,राधे श्याम मुरली वाले,Hindi,Bilawal,Bilawal,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.979863,,0,0,reconstructed_from_surviving_pairs_csv
+SB0285,जय श्री नंदकिशोर लाल,Hindi,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0286,हरि हरि बोल निताई गौर बोल,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0287,सईं तेरी याद महासुखदाई,Hindi,Bhairavi,Bhairavi,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0288,जय श्री गुरु देव करुणा सगर,Hindi,Bilawal,Bilawal,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0289,जय जय शिव शंकर,Hindi,Bhairavi,Bhairavi,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0290,राधा श्याम मिलन हो,Hindi,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0291,गुरु गोविंद दोऊ खड़े,Hindi,Bhairavi,Bhairavi,10,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0292,जय जय गौरांग नित्यानंद,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.859613,,0,0,reconstructed_from_surviving_pairs_csv
+SB0293,राधे श्याम नाम रस पियो,Hindi,Bhairavi,Bhairavi,7,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0294,राम को देख जनक नंदिनी,Hindi,Asavari,Asavari,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.853235,,0,0,reconstructed_from_surviving_pairs_csv
+SB0295,जय श्री राधा श्याम सुंदर,Hindi,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0296,गौरांग महाप्रभु जय जय,Hindi,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0297,राधा गोविंद राधे श्याम,Bengali,Khamaj,Khamaj,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.981633,,0,0,reconstructed_from_surviving_pairs_csv
+SB0298,जय निताई गौर हरि नाम,Hindi,Khamaj,Khamaj,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.717665,,0,0,reconstructed_from_surviving_pairs_csv
+SB0299,राधे श्याम मोहे भज ले,Bengali,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0300,नित्यानंद गौर प्रीत बरसवे,Hindi,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999979,,0,0,reconstructed_from_surviving_pairs_csv
+SB0301,जय श्री राम जन जन के प्राण,Bengali,Bilawal,Bilawal,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0302,भक्ति की गंगा बहा दे,Hindi,Bhairavi,Bhairavi,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.9994,,0,0,reconstructed_from_surviving_pairs_csv
+SB0303,राधे श्याम नाम जपो,Hindi,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0304,हरि कृष्ण गोविंद नाम लो,Hindi,Asavari,Asavari,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.807424,,0,0,reconstructed_from_surviving_pairs_csv
+SB0305,जय जय श्री कृष्ण चैतन्य,Hindi,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999998,,0,0,reconstructed_from_surviving_pairs_csv
+SB0306,राधा रानी दयालु माई,Sanskrit,Bhairavi,Bhairavi,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.985467,,0,0,reconstructed_from_surviving_pairs_csv
+SB0307,राम राम बोलो मन राम राम,Hindi,Todi,Todi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.999967,,0,0,reconstructed_from_surviving_pairs_csv
+SB0308,जय श्री गौरा हरि निताई,Hindi,Asavari,Asavari,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.516333,,0,0,reconstructed_from_surviving_pairs_csv
+SB0309,राधा श्याम गोविंद मुरारी,Bengali,Khamaj,Khamaj,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.615412,,0,0,reconstructed_from_surviving_pairs_csv
+SB0310,जय श्री राधा माधव,Hindi,Bilawal,Bilawal,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999961,,0,0,reconstructed_from_surviving_pairs_csv
+SB0311,हरे कृष्ण हरे राम,Hindi,Bhairavi,Bhairavi,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0312,राधे गोविंद गाओ रे,Sanskrit,Bhairavi,Bhairavi,28,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.989835,,0,0,reconstructed_from_surviving_pairs_csv
+SB0313,श्रीराम जय राम जय जय राम,Hindi,Khamaj,Khamaj,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.58338,,0,0,reconstructed_from_surviving_pairs_csv
+SB0314,जय निताई गौर हरि बोल,Sanskrit,Bhairavi,Bhairavi,25,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.915094,,0,0,reconstructed_from_surviving_pairs_csv
+SB0315,राधा रानी के चरणों में,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0316,गोविंद मुरारी माधव,Hindi,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.993044,,0,0,reconstructed_from_surviving_pairs_csv
+SB0317,हरि बोल रे मन हरि बोल,Sanskrit,Bhairavi,Bhairavi,7,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0318,जय श्री सीताराम,Bengali,Bilawal,Bilawal,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.88677,,0,0,reconstructed_from_surviving_pairs_csv
+SB0319,ओहे वैष्णव ठाकुर दया सगर,Hindi,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0320,जय श्री राधे श्याम सुंदर,Bengali,Asavari,Asavari,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.746028,,0,0,reconstructed_from_surviving_pairs_csv
+SB0321,निताई गौर प्रीत बरसवे,Hindi,Bhairavi,Bhairavi,27,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.996885,,0,0,reconstructed_from_surviving_pairs_csv
+SB0322,श्री गुरु चरण पद्म,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0323,जय हनुमान ज्ञान गुन सगर,Bengali,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0324,राधा प्यारी मोहे भावे,Hindi,Bilawal,Bilawal,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999961,,0,0,reconstructed_from_surviving_pairs_csv
+SB0325,हरि नाम प्रेम रस बरसे,Hindi,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0326,जय श्री गणेश जय गणराय,Hindi,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0327,गोविंद नाम लियो मन,Sanskrit,Bhairavi,Bhairavi,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0328,राधे राधे श्याम बोलो,Hindi,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.998457,,0,0,reconstructed_from_surviving_pairs_csv
+SB0329,श्री कृष्ण गोविंद हरे मुरारी,Hindi,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0330,जय निताई गौरांग जय,Sanskrit,Khamaj,Khamaj,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.963944,,0,0,reconstructed_from_surviving_pairs_csv
+SB0331,राधा कृष्ण एक आत्मा,Bengali,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.000502,,0,0,reconstructed_from_surviving_pairs_csv
+SB0332,हरे गोविंद जय जय गोपाल,Hindi,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999943,,0,0,reconstructed_from_surviving_pairs_csv
+SB0333,जय श्री राम जय श्री हनुमान,Hindi,Bhairavi,Bhairavi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0334,गोरा रंग का प्यार,Hindi,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0335,राधे राधे बोलो श्याम आएंगे,Hindi,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0336,जय श्री राधा जय श्री श्याम,Hindi,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0337,हरि नाम सकीर्तन गाओ रे,Hindi,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0338,जय श्री लक्ष्मीनारायण,Hindi,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.000214,,0,0,reconstructed_from_surviving_pairs_csv
+SB0339,राधा रानी मोहे रंग दो लाल,Hindi,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0340,गोविंद दामोदर माधव,Hindi,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999979,,0,0,reconstructed_from_surviving_pairs_csv
+SB0341,जय जय गौर हरि जय जय निताई,Sanskrit,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0342,राधे राधे नाम जपो,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0343,हरे कृष्ण मंत्र जपो रे,Hindi,Asavari,Asavari,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0344,जय श्री विष्णु हरि नारायण,Sanskrit,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0345,राधे श्याम रसिया प्यारे,Sanskrit,Asavari,Asavari,32,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.767166,,0,0,reconstructed_from_surviving_pairs_csv
+SB0346,श्री गुरु देव करुणा सगर,Hindi,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.000214,,0,0,reconstructed_from_surviving_pairs_csv
+SB0347,राम नाम सुखदाई,Hindi,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0348,जय श्री कृष्ण चैतन्य प्रभु,Hindi,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999979,,0,0,reconstructed_from_surviving_pairs_csv
+SB0349,राधा कृष्ण मेरे जीवन प्राण,Sanskrit,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0350,जय हनुमान जय श्रीराम,Hindi,Bilawal,Bilawal,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999995,,0,0,reconstructed_from_surviving_pairs_csv
+SB0351,गोविंद मुरारी नाम लो रे,Hindi,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,1.0,,0,0,reconstructed_from_surviving_pairs_csv
+SB0352,राधा रानी दयालु माँ,Hindi,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999991,,0,0,reconstructed_from_surviving_pairs_csv
+SB0353,श्रीराम जय सीता राम,Hindi,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,1.0,,0,0,reconstructed_from_surviving_pairs_csv
+SB0354,राधे श्याम तेरे नाम की गंगा,Hindi,Bilawal,Bilawal,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.795772,,0,0,reconstructed_from_surviving_pairs_csv
+SB0355,गौर निताई प्रेम बरसवे,Hindi,Bilawal,Bilawal,31,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0356,हरि नाम जपो रे भाई,Bengali,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,1.0,,0,0,reconstructed_from_surviving_pairs_csv
+SB0357,जय श्री राधा प्यारी,Hindi,Bilawal,Bilawal,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.795772,,0,0,reconstructed_from_surviving_pairs_csv
+SB0358,राम को देख जनक नंदिनी,Hindi,Bilawal,Bilawal,31,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0359,राधे कृष्ण बोलो मन,Hindi,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.997242,,0,0,reconstructed_from_surviving_pairs_csv
+SB0360,राधे श्याम सुंदर मोहन,Hindi,Bilawal,Bilawal,36,very_long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0361,जय श्री राम जन जन के प्राण,Hindi,Bilawal,Bilawal,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.992971,,0,0,reconstructed_from_surviving_pairs_csv
+SB0362,हरे कृष्ण नाम गाओ रे,Hindi,Bilawal,Bilawal,10,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.326869,,1,0,reconstructed_from_surviving_pairs_csv
+SB0363,जय श्री राधा प्यारी रानी,Hindi,Bilawal,Bilawal,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999889,,0,0,reconstructed_from_surviving_pairs_csv
+SB0364,गोविंद दामोदर माधवेत,Hindi,Bilawal,Bilawal,24,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.75432,,0,0,reconstructed_from_surviving_pairs_csv
+SB0365,श्री गुरु कृपा कर देना,Sanskrit,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999978,,0,0,reconstructed_from_surviving_pairs_csv
+SB0366,जय निताई गौरांग,Hindi,Bhairavi,Bhairavi,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.999822,,0,0,reconstructed_from_surviving_pairs_csv
+SB0367,राधे राधे नाम ले लो,Bengali,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0368,श्रीराम जय सीताराम,Hindi,Bhairavi,Bhairavi,29,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.999997,,0,0,reconstructed_from_surviving_pairs_csv
+SB0369,जय हनुमान दीनदयाल,Hindi,Khamaj,Khamaj,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0370,राधा रानी दया करो,Hindi,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.273971,,0,0,reconstructed_from_surviving_pairs_csv
+SB0371,हरि नाम जपो रे भाई,Hindi,Kalyan,Kalyan,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0372,गोविंद जय जय गोपाल जय,Hindi,Todi,Todi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.998459,,0,0,reconstructed_from_surviving_pairs_csv
+SB0373,राधे श्याम तेरे नाम की लोरी,Sanskrit,Asavari,Asavari,27,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0374,हरि बोल निताई गौर बोल,Hindi,Kafi,Kafi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.864648,,0,0,reconstructed_from_surviving_pairs_csv
+SB0375,जय श्री विष्णु हरि नारायण,Bengali,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.000502,,0,0,reconstructed_from_surviving_pairs_csv
+SB0376,राधे कृष्ण तेरे भक्त पुकारे,Sanskrit,Kafi,Kafi,28,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.82284,,0,0,reconstructed_from_surviving_pairs_csv
+SB0377,गुरु ब्रह्मा गुरु विष्णु,Hindi,Kafi,Kafi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.99987,,0,0,reconstructed_from_surviving_pairs_csv
+SB0378,जय श्री राधा गोविंद,Sanskrit,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,1.0,,0,0,reconstructed_from_surviving_pairs_csv
+SB0379,हरि हरि नाम सकीर्तन,Hindi,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999997,,0,0,reconstructed_from_surviving_pairs_csv
+SB0380,जय श्री राम जय हनुमान,Hindi,Kafi,Kafi,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.589436,,0,0,reconstructed_from_surviving_pairs_csv
+SB0381,राधे राधे जपो चले आएंगे बिहारी,Hindi,Bilawal,Bilawal,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0382,जय जय गौर हरि नाम,Hindi,Bhairavi,Bhairavi,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0383,गोविंद बोलो हरि गोपाल बोलो,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.680078,,0,0,reconstructed_from_surviving_pairs_csv
+SB0384,राधा कृष्ण एक आत्मा,Hindi,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0385,श्रीराम सिया राम जय जय राम,Hindi,Khamaj,Khamaj,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.846082,,0,0,reconstructed_from_surviving_pairs_csv
+SB0386,जय श्री राधा रानी प्यारी,Hindi,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.000214,,0,0,reconstructed_from_surviving_pairs_csv
+SB0387,नित्यानंद गौर प्रेम बरसवे,Hindi,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999943,,0,0,reconstructed_from_surviving_pairs_csv
+SB0388,हरे कृष्ण मंत्र धुन,Bengali,Bhairavi,Bhairavi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0389,जय श्री गणेश शुभंकर,Sanskrit,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0390,राधे श्याम मोरे नयन बसे,Sanskrit,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0391,गोविंद नाम की माला,Hindi,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0392,जय श्री राधा गोपाल,Hindi,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0393,हरे कृष्ण हरे हरे,Hindi,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.000214,,0,0,reconstructed_from_surviving_pairs_csv
+SB0394,श्री गुरु देव जय जय,Sanskrit,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0395,राधे गोविंद प्रेम रस,Hindi,Bhairavi,Bhairavi,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0396,जय जय शिव शंकर भोलेनाथ,Hindi,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.998457,,0,0,reconstructed_from_surviving_pairs_csv
+SB0397,राधा रानी अमृत रस,Hindi,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0398,जय श्री विष्णु हरि हर,Hindi,Khamaj,Khamaj,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.846082,,0,0,reconstructed_from_surviving_pairs_csv
+SB0399,गौर निताई बोलो रे,Sanskrit,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.002255,,0,0,reconstructed_from_surviving_pairs_csv
+SB0400,राधे राधे प्यारे राधे,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.982887,,0,0,reconstructed_from_surviving_pairs_csv
+SB0401,श्रीराम जय सीता जय,Hindi,Bhairavi,Bhairavi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0402,हरे कृष्ण तेरी बंसी,Hindi,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0403,जय श्री राधा माधव मनमोहन,Hindi,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0404,हरि नाम अमृत धारा,Hindi,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0405,जय नंदकिशोर नंदलाला,Sanskrit,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0406,राधा कृष्ण गोविंद बोलो रे,Hindi,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.000214,,0,0,reconstructed_from_surviving_pairs_csv
+SB0407,श्री गुरु नाम अमृत बरसे,Hindi,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0408,राधे राधे गाओ मन,Hindi,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999979,,0,0,reconstructed_from_surviving_pairs_csv
+SB0409,गोविंद मुरारी राधा प्यारे,Hindi,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0410,राधे श्याम मन मोहन मुरारी,Hindi,Bilawal,Bilawal,36,very_long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.991071,,0,0,reconstructed_from_surviving_pairs_csv
+SB0411,जय निताई गौर हरि नाम गाओ,Hindi,Asavari,Asavari,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0412,राम सीता जय जय राम,Bengali,Kafi,Kafi,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999989,,0,0,reconstructed_from_surviving_pairs_csv
+SB0413,राधा रानी श्याम सुंदर,Hindi,Kafi,Kafi,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.99987,,0,0,reconstructed_from_surviving_pairs_csv
+SB0414,हरे गोविंद मुरारी,Hindi,Bilawal,Bilawal,24,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.982789,,0,0,reconstructed_from_surviving_pairs_csv
+SB0415,जय श्री गुरु देव करुणा सगर,Hindi,Kafi,Kafi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.00996,,1,0,reconstructed_from_surviving_pairs_csv
+SB0416,गौर निताई दयाल,Hindi,Bilawal,Bilawal,25,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0417,राधे राधे नाम जपो रे भाई,Bengali,Bilawal,Bilawal,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,1.0,,0,0,reconstructed_from_surviving_pairs_csv
+SB0418,जय शिव शंकर भोले नाथ,Hindi,Bilawal,Bilawal,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,1.0,,0,0,reconstructed_from_surviving_pairs_csv
+SB0419,गोविंद नाम की माला,Hindi,Bhairavi,Bhairavi,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0420,राधे श्याम मोरे प्राण के सगे,Hindi,Bhairavi,Bhairavi,26,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.995646,,0,0,reconstructed_from_surviving_pairs_csv
+SB0421,जय श्री हनुमान जय जय,Hindi,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0422,राधा गोविंद माधव,Hindi,Asavari,Asavari,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0423,जय नित्यानंद प्रभु दयाल,Hindi,Asavari,Asavari,32,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0424,राधे श्याम रसो भरे,Bengali,Bilawal,Bilawal,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.985786,,0,0,reconstructed_from_surviving_pairs_csv
+SB0425,गोरा प्रेम बरसे निताई नामे,Hindi,Bilawal,Bilawal,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.921827,,0,0,reconstructed_from_surviving_pairs_csv
+SB0426,जय श्री राधा श्याम सुंदर,Bengali,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.982514,,0,0,reconstructed_from_surviving_pairs_csv
+SB0427,हरी नाम रसना बस जाए,Hindi,Bilawal,Bilawal,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0428,रघुपति राघव राजा राम,Hindi,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.812883,,0,0,reconstructed_from_surviving_pairs_csv
+SB0429,राधे श्याम नाम की धुन,Hindi,Bilawal,Bilawal,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.99983,,4,0,reconstructed_from_surviving_pairs_csv
+SB0430,जय श्री गणेश देवा,Hindi,Kafi,Kafi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.015554,,0,0,reconstructed_from_surviving_pairs_csv
+SB0431,गुरु नाम जपो रे मन,Hindi,Bilawal,Bilawal,10,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.843292,,0,0,reconstructed_from_surviving_pairs_csv
+SB0432,राधे श्याम प्रेम रस,Hindi,Bilawal,Bilawal,5,short,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.966848,,0,0,reconstructed_from_surviving_pairs_csv
+SB0433,जय निताई गौर हरि कीर्तन,Hindi,Poorvi,Poorvi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.989584,,0,0,reconstructed_from_surviving_pairs_csv
+SB0434,शिव शंकर जय महादेव,Bengali,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,2,0,reconstructed_from_surviving_pairs_csv
+SB0435,राधा नाम अमृत रस,Hindi,Bilawal,Bilawal,7,short,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.671581,,0,0,reconstructed_from_surviving_pairs_csv
+SB0436,गोविंद दामोदर हरि,Hindi,Bilawal,Bilawal,7,short,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.666468,,0,0,reconstructed_from_surviving_pairs_csv
+SB0437,जय श्री राम जय हनुमान,Sanskrit,Bilawal,Bilawal,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.17017,,2,0,reconstructed_from_surviving_pairs_csv
+SB0438,राधे श्याम भज ले मन,Hindi,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0439,गौर हरि जय निताई,Hindi,Bilawal,Bilawal,7,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0440,राधा कृष्ण मोरे प्राण,Bengali,Khamaj,Khamaj,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0441,जय गुरु कृपा सगर,Hindi,Bhairavi,Bhairavi,26,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.960287,,0,0,reconstructed_from_surviving_pairs_csv
+SB0442,गोविंद नाम रस भरे,Hindi,Bilawal,Bilawal,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.153864,,0,0,reconstructed_from_surviving_pairs_csv
+SB0443,राधा श्याम मन मोहन,Hindi,Khamaj,Khamaj,26,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,2,0,reconstructed_from_surviving_pairs_csv
+SB0444,जय श्री विष्णु हरि हर,Hindi,Bilawal,Bilawal,22,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999916,,0,0,reconstructed_from_surviving_pairs_csv
+SB0445,राधे श्याम सुंदर श्याम,Sanskrit,Kafi,Kafi,28,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0446,गौर निताई नाम रस,Hindi,Bilawal,Bilawal,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999997,,0,0,reconstructed_from_surviving_pairs_csv
+SB0447,श्री राम जय राम जय जय राम,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999968,,1,0,reconstructed_from_surviving_pairs_csv
+SB0448,राधा कृष्ण नाम जपो,Sanskrit,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.96422,,0,0,reconstructed_from_surviving_pairs_csv
+SB0449,जय शिव ओंकार,Hindi,Khamaj,Khamaj,22,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0450,राधे श्याम नाम की गंगा,Hindi,Kafi,Kafi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.936982,,2,0,reconstructed_from_surviving_pairs_csv
+SB0451,गौर हरि जय निताई गौर,Hindi,Bhairavi,Bhairavi,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.997012,,0,0,reconstructed_from_surviving_pairs_csv
+SB0452,राधे श्याम भक्ति सगर,Bengali,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0453,जय श्री राधा कृष्ण मुरारी,Hindi,Khamaj,Khamaj,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.846082,,0,0,reconstructed_from_surviving_pairs_csv
+SB0454,गोविंद नाम की जोती,Hindi,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.000214,,0,0,reconstructed_from_surviving_pairs_csv
+SB0455,राधे श्याम मोहिनी,Hindi,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999943,,0,0,reconstructed_from_surviving_pairs_csv
+SB0456,गौर हरि नाम की धुन,Hindi,Bhairavi,Bhairavi,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0457,जय श्री राम जय हनुमान जय,Bengali,Bhairavi,Bhairavi,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0458,राधा रानी अमृत मूर्ति,Hindi,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0459,गोविंद दामोदर माधव श्याम,Hindi,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0460,राधे श्याम नाम अमृत रस,Sanskrit,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0461,जय श्री राम सिया राम,Hindi,Bhairavi,Bhairavi,26,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.995646,,0,0,reconstructed_from_surviving_pairs_csv
+SB0462,गौर निताई हरि बोलो रे,Hindi,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0463,राधा गोविंद भक्त मोर,Bengali,Asavari,Asavari,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0464,जय श्री गुरु नाम की जोति,Hindi,Asavari,Asavari,32,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0465,जय श्री गुरुदेव शरणं मम,Hindi,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0466,राधे श्याम भज मन रे,Sanskrit,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0467,गोविन्दो दामोदर माधवो,Hindi,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0468,हरि हरि नामे सुखे छे,Sanskrit,Bilawal,Bilawal,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0469,जय राधा गोविन्द हरे,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0470,शिव शम्भो महादेव शरणं मम,Bengali,Bhairavi,Bhairavi,8,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0471,गौराङ्ग निताई दयालु,Sanskrit,Bilawal,Bilawal,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0472,राधे श्याम नामे रस भरे,Bengali,Asavari,Asavari,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0473,हरे राम हरे राम राम राम हरे हरे,Hindi,Bhairavi,Bhairavi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0474,गोरा गोविन्दो गाय रे,Sanskrit,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.85606,,0,0,reconstructed_from_surviving_pairs_csv
+SB0475,जय श्री राधे श्याम सुन्दर,Bengali,Bhairavi,Bhairavi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0476,हरि नाम प्रेमरस माधुरी,Hindi,Bhairavi,Bhairavi,6,short,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0477,जय श्री राम जनक नन्दन,Hindi,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0478,गोविन्दो हरि गोपालो,Hindi,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0479,जय राधा माधव जय कुञ्ज बिहारी,Bengali,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0480,हरि नामे छाय माय गेलो,Sanskrit,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.85606,,0,0,reconstructed_from_surviving_pairs_csv
+SB0481,राधे श्याम मोहन मन हरे,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0482,जय श्री विष्णु नारायण,Hindi,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0483,भजो रे मन गोविन्द नाम,Sanskrit,Bilawal,Bilawal,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.85606,,0,0,reconstructed_from_surviving_pairs_csv
+SB0484,नित्यानन्दो गौरचाँद,Hindi,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0485,राधे श्याम मनोहर,Bengali,Khamaj,Khamaj,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.942131,,0,0,reconstructed_from_surviving_pairs_csv
+SB0486,गोविन्दो नामो सदा जपो,Hindi,Bhairavi,Bhairavi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0487,राधा रमण हरे गोविन्द,Bengali,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0488,शिव शम्भो महेश त्रिलोचन,Hindi,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0489,राधे श्याम नामे रंग लागे,Sanskrit,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0490,जय निताई गौर हरि,Hindi,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999979,,0,0,reconstructed_from_surviving_pairs_csv
+SB0491,हरे गोविन्दो जय गोपालो,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0492,जय श्री राम सीता राम,Bengali,Bhairavi,Bhairavi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0493,राधे श्याम रसिया श्याम,Hindi,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0494,गोरा गोविन्द प्रेम रंग,Hindi,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0495,हरि नामो मुक्तिदायिनी,Bengali,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0496,जय राधे जय श्याम सुन्दर,Bengali,Bhairavi,Bhairavi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0497,गोविन्दो दामोदर नामो गाओ,Hindi,Bhairavi,Bhairavi,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0498,जय श्री विष्णु हरि हर,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0499,राधा कृष्णो प्रेमे पागल,Sanskrit,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.891366,,0,0,reconstructed_from_surviving_pairs_csv
+SB0500,जय गुरु जय गुरुदेव,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0501,राधे श्याम निताई गौर,Hindi,Bilawal,Bilawal,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.995928,,0,0,reconstructed_from_surviving_pairs_csv
+SB0502,गोविन्दो गोविन्दो नामे गाओ,Bengali,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0503,राधे श्याम मोहन मन हरे,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0504,जय गौराङ्गो नित्यानन्दो,Hindi,Bilawal,Bilawal,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999642,,0,0,reconstructed_from_surviving_pairs_csv
+SB0505,अधरं मधुरं,Bengali,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0506,अक्रोध परमानन्द नित्यानन्द राय,Bengali,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0507,अमर जीवन,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0508,अमर निताई मिले ना,Bengali,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0509,अम्बुदाम्बुजेन्द्रनील,Sanskrit,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0510,अमि जमुनापुलिने,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0511,मैं तो दुरजन अति सदा दुराचार,Bengali,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0512,अनादि कर्म फल,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0513,अंतर मंदिर जागो जागो,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0514,और कौन बजाए बंसी,Bengali,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0515,और क्यों माया जाल,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0516,और कितना काल,Bengali,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0517,अरे भाई भजो मोरा,Bengali,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0518,असलो कथा बोलते,Bengali,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0519,आत्म निवेदन तव पादे,Bengali,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0520,अवतार सर गौरा अवतार,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0521,भज भक्तवत्सल,Bengali,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0522,"भज गौरांग, कह गौरांग",Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0523,भज रे भज रे अमर,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0524,भले गौरा गदाधर की आरती,Bengali,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0525,भूलिया तुम्हारे,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0526,बोलो हरि बोलो,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0527,बड़ा सुख का खबर गाऊँ,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0528,चरण कमल,Bengali,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0529,देवी सुरेश्वरी भगवती गंगे,Sanskrit,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0530,धन मोर नित्यानंद,Bengali,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0531,दयाल निताई चैतन्य,Bengali,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0532,दुर्लभ मानव जन्म,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0533,दुष्ट मन,Bengali,Asavari,Asavari,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0534,ए बारो करुणा करो,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0535,एक दिन शांतिपुरे,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0536,अब समझा,Bengali,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0537,ऐसी दुरमति,Bengali,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0538,गंगेय चंपेय,Sanskrit,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0539,गौरांग बोलिते होंगे,Bengali,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0540,गौरांग कृपा करो,Bengali,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0541,गौरांगर के दो चरण,Bengali,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0542,गाओ गोरा मधुर स्वरे,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0543,गाओ गौरचंद जीव के लिए,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0544,गोपीनाथ अमर उपाय,Bengali,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0545,गोपीनाथ घटाओ ससर,Bengali,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0546,गोपीनाथ मम निवेदन सुनो,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0547,गोरा पाहुन,Bengali,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0548,गुरुदेव कृपा बिंदु दिया,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0549,गुरुदेव! बड़ी कृपा करो,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0550,गुरुदेव व्रज वने व्रज,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0551,हरि बोलो हरि बोलो हरि बोलो भाई रे,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0552,हरि हराये नमः कृष्ण यादवाय,Sanskrit,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0553,हरि हरि व्यर्थ जन्म,Bengali,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0554,हे गोविंद हे गोपाल केशव माधव,Hindi,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0555,हुंकार गर्जनादि आह,Bengali,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0556,ईश्वर परम कृष्ण,Sanskrit,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0557,जय जय राधा कृष्ण,Bengali,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0558,जीव जागो जीव जागो,Bengali,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0559,कब गौरा वन,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0560,कब होंगे बोलो,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0561,कब मैं वैष्णव चिनिबो,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0562,कब श्री चैतन्य मुझ पर कृपा करेंगे,Bengali,Khamaj,Khamaj,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Khamaj,2,0,reconstructed_from_surviving_pairs_csv
+SB0563,कली कुक्कुर कदन,Bengali,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0564,क्यों हरे कृष्ण नाम,Bengali,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0565,केशव तव जगत विचित्र,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0566,क्या जानूँ क्या बोले,Bengali,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0567,किस रूप से पाऊँ सेवा,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0568,कृपा करो वैष्णव ठाकुर,Bengali,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0569,कृष्ण देव भवंतं वंदे,Sanskrit,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0570,कृष्ण से चतुरमुख,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0571,कृष्ण तव पुण्य होगा भाई,Bengali,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0572,कृष्णोत्त्कर्तन गान नर्तन,Bengali,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0573,मदन मोहन तनु,Bengali,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0574,मम मन मंदिर,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0575,मनस देहो गेहो जो कुछ मोर,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0576,मीरा प्रभु आओ गिरिधारी,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0577,ना योग सिद्धि ना ममस्तु,Sanskrit,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0578,नदिया गोडरुमे नित्यानंद महाजन,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0579,नमस्ते नरसिंहाय,Sanskrit,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0580,नमो नमो तुलसी कृष्ण प्रेयसी,Sanskrit,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0581,नारद मुनि बजाएं वीणा,Bengali,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0582,निज कर्म दोष फल,Bengali,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0583,निताई गुण मणि,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0584,निताई चरण कमल,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0585,ओहे वैष्णव ठाकुर,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0586,ओ रे मन भलोनाही लागे ये ससर,Bengali,Asavari,Asavari,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0587,परम करुणा पाहुन दो जन,Bengali,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0588,प्रभु तव चरण युगल,Bengali,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0589,प्रलय पयोधि जले,Sanskrit,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0590,राधा कृष्ण बोल बोल,Bengali,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0591,राधा कुंड तट कुंज कुटीर,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0592,शरीर अविद्या जाल,Bengali,Asavari,Asavari,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0593,श्री कृष्ण चैतन्य प्रभु जीव दया करी,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0594,श्री रूप मंजरी पाद,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0595,शुद्ध भक्त चरण रेनु,Bengali,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0596,उदिलो अरुणा,Bengali,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0597,विभावरी शेष,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0598,विद्यारा विलासे,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0599,यदि ते हरि पद सरोज सुधा,Sanskrit,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0600,राधे नाम की धारा बहती है,Hindi,Kafi,Kafi,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0601,श्याम बंसीवाले मोरे नयन चुराले,Hindi,Asavari,Asavari,31,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.998064,,1,0,reconstructed_from_surviving_pairs_csv
+SB0602,जय राधा वृन्दावन रानी,Hindi,Khamaj,Khamaj,28,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.964056,,1,0,reconstructed_from_surviving_pairs_csv
+SB0603,श्याम मोहन गोपाल श्रीकृष्ण घनश्याम,Hindi,Asavari,Asavari,34,very_long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.998445,,1,0,reconstructed_from_surviving_pairs_csv
+SB0604,सखा तू गिरिधर मोरे,Hindi,Asavari,Asavari,34,very_long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.999069,,1,0,reconstructed_from_surviving_pairs_csv
+SB0605,श्याम तेरी चितचोर अदा,Hindi,Asavari,Asavari,31,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.999562,,1,0,reconstructed_from_surviving_pairs_csv
+SB0606,राधे राधे बोल मन प्यारे,Hindi,Bhairavi,Bhairavi,29,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0607,गौर हरि दयाल निताई दयाल,Hindi,Bilawal,Bilawal,36,very_long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,2,0,reconstructed_from_surviving_pairs_csv
+SB0608,श्याम रस बरसे राधा सग,Hindi,Asavari,Asavari,35,very_long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.981232,,1,0,reconstructed_from_surviving_pairs_csv
+SB0609,राधे शरण तेरी राधे शरण,Hindi,Khamaj,Khamaj,28,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.978443,,1,0,reconstructed_from_surviving_pairs_csv
+SB0610,हनुमंत जय हनुमंत बलवंत,Hindi,Asavari,Asavari,30,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.998906,,1,0,reconstructed_from_surviving_pairs_csv
+SB0611,श्रीराम नाम औषधि प्यारी,Hindi,Asavari,Asavari,35,very_long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.998976,,1,0,reconstructed_from_surviving_pairs_csv
+SB0612,राधा रमन रसिया मोहन,Hindi,Khamaj,Khamaj,28,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.978443,,1,0,reconstructed_from_surviving_pairs_csv
+SB0613,निताई गौर प्रेम दिया रे भाई,Hindi,Bilawal,Bilawal,38,very_long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,2,0,reconstructed_from_surviving_pairs_csv
+SB0614,श्याम मेरो सवरिया,Hindi,Asavari,Asavari,31,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.998064,,1,0,reconstructed_from_surviving_pairs_csv
+SB0615,श्री गुरु चरणों में जीवन मेरा,Hindi,Asavari,Asavari,34,very_long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.998445,,1,0,reconstructed_from_surviving_pairs_csv
+SB0616,गिरधारी मोहन मेरे,Hindi,Asavari,Asavari,30,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.995171,,1,0,reconstructed_from_surviving_pairs_csv
+SB0617,भज मन राधा कृष्ण नाम,Hindi,Asavari,Asavari,35,very_long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.981232,,1,0,reconstructed_from_surviving_pairs_csv
+SB0618,राधिका मोरी रानी,Hindi,Khamaj,Khamaj,28,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.978443,,1,0,reconstructed_from_surviving_pairs_csv
+SB0619,हरि बोल हरि बोल श्री गौर हरि बोल,Hindi,Bilawal,Bilawal,36,very_long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,2,0,reconstructed_from_surviving_pairs_csv
+SB0620,श्याम तेरे चरणों की धूल,Hindi,Bhairavi,Bhairavi,28,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0621,राधे तेरी चाल निहारूँ,Hindi,Khamaj,Khamaj,28,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.964056,,1,0,reconstructed_from_surviving_pairs_csv
+SB0622,दामोदर लाला सुंदर,Hindi,Bhairavi,Bhairavi,31,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.533993,,2,0,reconstructed_from_surviving_pairs_csv
+SB0623,राधा शरण में रख लो,Hindi,Khamaj,Khamaj,28,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.978443,,1,0,reconstructed_from_surviving_pairs_csv
+SB0624,श्री गोविंद श्याम सुंदर,Hindi,Asavari,Asavari,31,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.997456,,2,0,reconstructed_from_surviving_pairs_csv
+SB0625,राधे राधे श्याम मिला दे,Hindi,Asavari,Asavari,35,very_long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.981232,,1,0,reconstructed_from_surviving_pairs_csv
+SB0626,राधा रानी दे दो दर्शन,Hindi,Khamaj,Khamaj,28,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.978443,,1,0,reconstructed_from_surviving_pairs_csv
+SB0627,हरि हरि नाम सकीर्तन गाओ,Hindi,Bilawal,Bilawal,36,very_long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,2,0,reconstructed_from_surviving_pairs_csv
+SB0628,कान्हा मोरे नंदलाला,Hindi,Asavari,Asavari,31,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.998064,,1,0,reconstructed_from_surviving_pairs_csv
+SB0629,भोले शंकर आशुतोष,Hindi,Bhairavi,Bhairavi,29,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,2,0,reconstructed_from_surviving_pairs_csv
+SB0630,जय जय श्री यमुना मैया,Hindi,Asavari,Asavari,30,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.998906,,1,0,reconstructed_from_surviving_pairs_csv
+SB0631,गिरिराज धरण कान्हा मोहन,Hindi,Asavari,Asavari,33,very_long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.979247,,2,0,reconstructed_from_surviving_pairs_csv
+SB0632,श्री निताई गौर बरो दयाल,Hindi,Bilawal,Bilawal,38,very_long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,2,0,reconstructed_from_surviving_pairs_csv
+SB0633,राधा माधव श्यामसुंदर,Hindi,Asavari,Asavari,31,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.998064,,1,0,reconstructed_from_surviving_pairs_csv
+SB0634,तेरो नाम ही आधार मोरे श्याम,Hindi,Bhairavi,Bhairavi,28,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0635,राधे राधे वृन्दावन वाली,Hindi,Asavari,Asavari,35,very_long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.981232,,1,0,reconstructed_from_surviving_pairs_csv
+SB0636,गौरांग महाप्रभु जय जय जय,Hindi,Bilawal,Bilawal,36,very_long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,2,0,reconstructed_from_surviving_pairs_csv
+SB0637,श्यामा श्याम की जोड़ी निराली,Hindi,Asavari,Asavari,31,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.998064,,1,0,reconstructed_from_surviving_pairs_csv
+SB0638,राधे किशोरी व्रज की धनी,Hindi,Khamaj,Khamaj,31,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.932668,,2,0,reconstructed_from_surviving_pairs_csv
+SB0639,श्याम तेरी मुरली ने बुलाया,Hindi,Asavari,Asavari,30,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.998906,,1,0,reconstructed_from_surviving_pairs_csv
+SB0640,जय जय श्री राधे श्री राधे,Hindi,Khamaj,Khamaj,28,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.978443,,1,0,reconstructed_from_surviving_pairs_csv
+SB0641,गोपाला गोविंदा मोहन प्यारे,Hindi,Bilawal,Bilawal,35,very_long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,2,0,reconstructed_from_surviving_pairs_csv
+SB0642,श्याम शरण में आ गया मैं,Hindi,Bhairavi,Bhairavi,28,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0643,राधे रानी मोहे भावे,Hindi,Khamaj,Khamaj,28,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.964056,,1,0,reconstructed_from_surviving_pairs_csv
+SB0644,जय बाल गोपाल नंदलाला,Hindi,Bilawal,Bilawal,35,very_long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,2,0,reconstructed_from_surviving_pairs_csv
+SB0645,राधे शरण तुम्हारी मेरी नैया पार,Hindi,Khamaj,Khamaj,31,long,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.932668,,2,0,reconstructed_from_surviving_pairs_csv
+SB0646,गोविन्द त्वं मम जीवनम्,Sanskrit,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0647,राधे मम हृदि निवस,Sanskrit,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0648,कृष्ण शरणं मम,Sanskrit,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0649,नन्दनन्दन श्याम,Sanskrit,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0650,राधा वल्लभो जय,Sanskrit,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.891366,,1,0,reconstructed_from_surviving_pairs_csv
+SB0651,हरिर्नाम प्रबोधकः,Sanskrit,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0652,भज गोपालकृष्णम्,Sanskrit,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0653,श्यामसुन्दरं नमामि,Sanskrit,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0654,गिरिधर लाला स्मरामि,Sanskrit,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0655,जय श्रीनित्यानन्दः,Sanskrit,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0656,राधे राधे व्रजेश्वरी,Sanskrit,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.891366,,1,0,reconstructed_from_surviving_pairs_csv
+SB0657,व्रजेश्वरि श्रीमते राधे,Sanskrit,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0658,शरणं शरणं राधे,Sanskrit,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0659,हरे कृष्ण हरे प्रभो,Sanskrit,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0660,राधे राधे जय राधे,Sanskrit,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0661,श्याम चित्तचोर,Sanskrit,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0662,माधव करुणा सिन्धो,Sanskrit,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0663,राधे गिरिधर प्रियसि,Sanskrit,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.891366,,1,0,reconstructed_from_surviving_pairs_csv
+SB0664,नाम सकीर्तनं जयति,Sanskrit,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0665,जय जय गोकुल चन्द्र,Sanskrit,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0666,श्री व्रज धाम वन्दे,Sanskrit,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0667,भक्तवत्सल गोविन्द,Sanskrit,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0668,राधा रसमृत सिंधु,Sanskrit,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.891366,,1,0,reconstructed_from_surviving_pairs_csv
+SB0669,गिरिधरि गोपालकृष्ण,Sanskrit,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0670,व्रजे वसमि नन्दसुतः,Sanskrit,Bilawal,Bilawal,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0671,मुरलीधरो देवकीनन्दनः,Sanskrit,Bilawal,Bilawal,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0672,राधिके तव पादपंकजम्,Sanskrit,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0673,हे करुणा निधान श्याम,Sanskrit,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0674,राधा हृदि मे वसतु,Sanskrit,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.891366,,1,0,reconstructed_from_surviving_pairs_csv
+SB0675,जय नृसिंहदेव प्रह्लादपाल,Sanskrit,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0676,लक्ष्मीपति मधुसूदन,Sanskrit,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0677,राधे राधे कल्याणम,Sanskrit,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0678,श्यामलाङ्ग सुन्दरो देवः,Sanskrit,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0679,वन्दे नन्दव्रजश्रेष्ठम्,Sanskrit,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0680,ब्रजे राधा रासेश्वरी,Sanskrit,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.891366,,1,0,reconstructed_from_surviving_pairs_csv
+SB0681,शरणं मे व्रजेश्वरी राधे,Sanskrit,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0682,दामोदर वन्दे,Sanskrit,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0683,श्रीमन् माधव शरणं,Sanskrit,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0684,रसिकेश्वरि राधे नमस्ते,Sanskrit,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0685,गौरा आमार प्राणेश्वर,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0686,निताई नामे उधार पेलाम,Bengali,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0687,गोरा बाँशी धरे डाके मोरे,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0688,आमार निताई दयार सगर,Bengali,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0689,हृदयेर माधव आछे अंतरे,Bengali,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0690,व्रिंदाबने बाँशी बजे रे,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0691,निताइर करुणा पेला रे भाई,Bengali,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.94544,,1,0,reconstructed_from_surviving_pairs_csv
+SB0692,गौरांगेर नाम लोए गाओ,Bengali,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0693,आमार जीवन श्यामेर चरणे,Bengali,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0694,राधामाधव आमार प्राण,Bengali,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.94544,,1,0,reconstructed_from_surviving_pairs_csv
+SB0695,हे गोरा दयामय निताईर सग,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0696,ओ गोपाल ओ गोविंदा रक्षो आमाय,Bengali,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0697,नाम लो मने लो हरे कृष्ण बोल,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0698,राधार चरण धोरी,Bengali,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0699,श्याम नाम अमर प्राण,Bengali,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0700,गौरा निताई आमार आशा,Bengali,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.94544,,1,0,reconstructed_from_surviving_pairs_csv
+SB0701,बृन्दाबने राधा नामेर धारा,Bengali,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0702,एइ बृन्दाबन प्रेमेर देश,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0703,आमार नयने श्याम रे,Bengali,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0704,हरि नाम जोतो बोले तोतो मोल्लिक सौरभ,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0705,प्राणेश्वर राधे राधे बोलो,Bengali,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.94544,,1,0,reconstructed_from_surviving_pairs_csv
+SB0706,निताइर चरणे मोर घর,Bengali,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0707,गोरा श्याम एकी प्राण,Bengali,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0708,नाम छीड़ो प्रेम दीयो,Bengali,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0709,निताई बोलिले पाप भागे,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0710,राधा ठाकुराणी दया करो,Bengali,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0711,श्यामेर बाँशी डाके मने मने,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0712,गौर हरी बोल हारिबोल रे भैय्या,Bengali,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0713,गोपीनाथ आमाय क्षमाओ,Bengali,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0714,आमार नयनोभोर राधे राधे,Bengali,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.94544,,1,0,reconstructed_from_surviving_pairs_csv
+SB0715,बृन्दाबने श्यामेर रास,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0716,हे नन्दलाल आमार दीन जान,Bengali,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0717,आमार प्राण गोविंद राय,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0718,राधे नाम नेऊ प्राण दाउ,Bengali,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0719,आश्रित आछि तोमार चरणे निताई,Bengali,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0720,गोरा दयाल मोर निताई दयाल मोर,Bengali,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0721,राधा प्राणेश्वरी आमार माता,Bengali,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.94544,,1,0,reconstructed_from_surviving_pairs_csv
+SB0722,जप हरे कृष्ण नाम रे भाई,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0723,राधार वृन्दावन लीला,Bengali,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0724,नामे रुचे प्रेमे दुचे,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0725,ठाकुरेर चरणे सर्वस्व दिलाम,Bengali,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0726,आमार गौरा आमार निताई,Bengali,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0727,दुलाल नंदलाल मोर कानाई,Bengali,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.94544,,1,0,reconstructed_from_surviving_pairs_csv
+SB0728,श्यामा सँवरी व्रजेर रानी,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0729,निताईर चरण कमल आश्रय आमार,Bengali,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0730,हृषिकेश प्रभु आमार जीवन,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0731,वृन्दावने मोने दही प्रेमेर धारा,Bengali,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.94544,,1,0,reconstructed_from_surviving_pairs_csv
+SB0732,गौरा नाम अमृतधारा,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0733,राधार चरण पाशे बसते चाई,Bengali,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0734,हे श्याम मोर प्राणेश,Bengali,Bilawal,Bilawal,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0735,नाम लोए बाची नाम छाड़े मरो,Bengali,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0736,आमार कानाई आमार जीवने,Bengali,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0737,वृन्दाबने राधिका डाके कान्हा रे,Bengali,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.94544,,1,0,reconstructed_from_surviving_pairs_csv
+SB0738,निताइर बोलते हबे प्राणेर दामे,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0739,आमार हृदये राधे राधे नाम,Bengali,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0740,गोरा निताई प्रेमे माते नाचा रे मन,Bengali,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0741,श्यामा श्यामेर प्रेमकथा,Bengali,Khamaj,Khamaj,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_unconstrained+melody_repair,0.94544,,1,0,reconstructed_from_surviving_pairs_csv
+SB0742,राधे श्याम मोरे प्रीतम,Hindi,Bilawal,Bilawal,24,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0743,श्याम घनश्याम दीनानाथ,Hindi,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0744,मोर नंदलाला आए रे,Hindi,Bhairavi,Bhairavi,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0745,कान्हा गिरिधर गिरीधारी,Hindi,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0746,राधा रानी रख लो शरण,Hindi,Bhairavi,Bhairavi,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0747,हरे राम हरे श्याम,Hindi,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0748,दीन दुखी तेरे चरण,Hindi,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0749,श्याम तेरी याद सताए,Hindi,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0750,राधे कृष्ण नाम उर धरो,Hindi,Bhairavi,Bhairavi,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0751,गिरिराज धरणे वाला,Hindi,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0752,रघुनाथ पति सीताराम,Hindi,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0753,श्यामा श्याम जोड़ी प्यारी,Hindi,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0754,भक्त वत्सल गोविंदा,Hindi,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0755,राधे राधे जपो रे,Hindi,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0756,मेरे नंदलाल मोहन,Hindi,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0757,श्याम शरण में आया,Hindi,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0758,राधा मोहन शरण तेरी,Hindi,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0759,करुणा करो श्याम मुरारी,Hindi,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0760,नंद के दुलारे लाल,Hindi,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0761,राधे राधे मेरी नैया पार,Hindi,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0762,गिरधारी मोहन दीन सहारे,Hindi,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0763,प्रभु दया कर लो मेरा,Hindi,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0764,मुरलीवाले घनश्याम,Hindi,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0765,मोहन मुरारी शरण दीजो,Hindi,Bilawal,Bilawal,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,1.0,,0,0,reconstructed_from_surviving_pairs_csv
+SB0766,राधा प्यारी मोरी नैया,Hindi,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0767,श्याम मन बसिया मोरा,Hindi,Bilawal,Bilawal,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0768,बाँके बिहारी सरकार,Hindi,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0769,कन्हैया नंदकुमार,Hindi,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0770,राधे श्याम रस बरसे,Hindi,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0771,गिरिधर तू ही आधार,Hindi,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0772,शरण तेरी प्रियतम श्याम,Hindi,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0773,राधा माधव मोहे भावे,Hindi,Bilawal,Bilawal,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0774,शरण पड़ी सवरे तेरे,Hindi,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0775,व्रज के गोपाल किशन कन्हैया,Hindi,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0776,राधा प्रभु मोहे तारो,Hindi,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0777,श्याम रूप निराला,Hindi,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0778,दामोदर मेरे नाथ,Hindi,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0779,घनश्याम मेरे कन्हैया,Hindi,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0780,राधे रानी मोरे प्राण,Hindi,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0781,गिरधर गिरिधर मोहन मोहन,Hindi,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0782,करुণা सिंधु नंदराया,Hindi,Bhairavi,Bhairavi,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0783,शरण तुम्हारी लाला,Hindi,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0784,मुझको थाम लो गिरधारी,Hindi,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0785,श्याम रंग में रंग दे,Hindi,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0786,राधे राधे सूना मन,Hindi,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0787,माखनचोर नंदकिशोर,Hindi,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0788,राधिका प्यारी मोहे तारो,Hindi,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0789,कान्हा मोहन मन हर लो,Hindi,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0790,राधे रस बरस दो,Hindi,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0791,गिरिराज दीन-दयाल,Hindi,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0792,निताई दया करो,Bengali,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0793,गौरांग नाम धरो रे,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0794,श्याम नाम अमर प्राण,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0795,निताई चरण शरण,Bengali,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,2,0,reconstructed_from_surviving_pairs_csv
+SB0796,हरिनाम रस मधुर,Bengali,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0797,गौर हरि बोलो भाई,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,4,0,reconstructed_from_surviving_pairs_csv
+SB0798,राधा माधव अमर प्राणेश,Bengali,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0799,ओ मेरे कनाई दयामय,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0800,वृंदावन में बंसी बजे,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0801,राधा के चरण लई,Bengali,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0802,निताई गौर प्रभु दयाल,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0803,ए मन श्याम के चरण धरो,Bengali,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,2,0,reconstructed_from_surviving_pairs_csv
+SB0804,हे गोपाल रक्षा करो,Bengali,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,inferred_nb_restricted,0.999982,,0,0,reconstructed_from_surviving_pairs_csv
+SB0805,राधे राधे बोलो रे भाई,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,4,0,reconstructed_from_surviving_pairs_csv
+SB0806,कृष्ण नाम अमृतधारा,Bengali,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0807,राधा का प्रेम अमूल्य,Bengali,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,2,0,reconstructed_from_surviving_pairs_csv
+SB0808,श्याम सुचंद मुरलीधर,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0809,नंदलाल अमर प्राण,Bengali,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,4,0,reconstructed_from_surviving_pairs_csv
+SB0810,हे निताई मेरे नाथ,Bengali,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0811,राधा रानी दया करो,Bengali,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,2,0,reconstructed_from_surviving_pairs_csv
+SB0812,श्री गोपाल श्याम सुंदर,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0813,गौर दयाल दीनबंधु,Bengali,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,2,0,reconstructed_from_surviving_pairs_csv
+SB0814,राधे श्याम प्रेम धारा,Bengali,Bilawal,Bilawal,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0815,कनाई तेरी बंसी डाके,Bengali,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0816,हरि गोविंद मेरी आशा,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0817,गौर नाम गा रे मन,Bengali,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,2,0,reconstructed_from_surviving_pairs_csv
+SB0818,ब्रजधाम मेरा घर,Bengali,Bilawal,Bilawal,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,1,0,reconstructed_from_surviving_pairs_csv
+SB0819,हे राधे वृंदावनेश्वरी,Bengali,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0820,कृष्ण श्याम घनश्याम,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0821,प्रेम नाम लेना होगा,Bengali,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,2,0,reconstructed_from_surviving_pairs_csv
+SB0822,हे गिरिधारी लाल,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0823,गौर निताई मेरे प्राणेश,Bengali,Bhairavi,Bhairavi,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,2,0,reconstructed_from_surviving_pairs_csv
+SB0824,हरी हरी बोल प्रिय भाई,Bengali,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0825,राधे राधे श्याम के सथ,Bengali,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0826,Nandadulal Kana re,Bengali,Bilawal,Bilawal,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0827,श्रीकृष्ण करुणासिन्धो,Sanskrit,Kalyan,Kalyan,30,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,2,0,reconstructed_from_surviving_pairs_csv
+SB0828,राधे व्रजेश्वरी देवी,Sanskrit,Kalyan,Kalyan,29,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,1,0,reconstructed_from_surviving_pairs_csv
+SB0829,वन्दे नन्दकिशोरं,Sanskrit,Kalyan,Kalyan,28,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,2,0,reconstructed_from_surviving_pairs_csv
+SB0830,गोविन्द गोकुलचन्द्र,Sanskrit,Kalyan,Kalyan,26,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,2,0,reconstructed_from_surviving_pairs_csv
+SB0831,माधव शरणं मम,Sanskrit,Kalyan,Kalyan,27,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Kalyan,2,0,reconstructed_from_surviving_pairs_csv
+SB0832,व्रजे राम्यं धाम,Sanskrit,Kalyan,Kalyan,26,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Kalyan,2,0,reconstructed_from_surviving_pairs_csv
+SB0833,नन्दघोष नन्दलाला,Sanskrit,Kalyan,Kalyan,27,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Kalyan,2,0,reconstructed_from_surviving_pairs_csv
+SB0834,व्रजवल्लभ राधिका,Sanskrit,Kalyan,Kalyan,27,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,2,0,reconstructed_from_surviving_pairs_csv
+SB0835,जय जय घनश्यामः,Sanskrit,Kalyan,Kalyan,28,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Kalyan,2,0,reconstructed_from_surviving_pairs_csv
+SB0836,श्रीश्यामसुन्दर प्रभो,Sanskrit,Kalyan,Kalyan,31,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,2,0,reconstructed_from_surviving_pairs_csv
+SB0837,राधारमण प्रभो,Sanskrit,Kalyan,Kalyan,27,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,2,0,reconstructed_from_surviving_pairs_csv
+SB0838,शरणं मे गिरिधर,Sanskrit,Kalyan,Kalyan,28,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Kalyan,2,0,reconstructed_from_surviving_pairs_csv
+SB0839,नमो नमः दामोदर,Sanskrit,Kalyan,Kalyan,27,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,2,0,reconstructed_from_surviving_pairs_csv
+SB0840,व्रजवधूवल्लभाय नमः,Sanskrit,Kalyan,Kalyan,29,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,2,0,reconstructed_from_surviving_pairs_csv
+SB0841,श्रीनाथ गोपालकृष्ण,Sanskrit,Kalyan,Kalyan,28,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,2,0,reconstructed_from_surviving_pairs_csv
+SB0842,हरि नारायण शरणम्,Sanskrit,Kalyan,Kalyan,33,very_long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,2,0,reconstructed_from_surviving_pairs_csv
+SB0843,व्रजगोपाल नाथ,Sanskrit,Kalyan,Kalyan,30,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,2,0,reconstructed_from_surviving_pairs_csv
+SB0844,राधे कृपा करो मे,Sanskrit,Kalyan,Kalyan,27,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,1,0,reconstructed_from_surviving_pairs_csv
+SB0845,मुरलीमनोहर देव,Sanskrit,Kalyan,Kalyan,28,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Kalyan,2,0,reconstructed_from_surviving_pairs_csv
+SB0846,घनश्याम नीलमेघ,Sanskrit,Kalyan,Kalyan,26,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,2,0,reconstructed_from_surviving_pairs_csv
+SB0847,करुणाकर नन्दसुत,Sanskrit,Kalyan,Kalyan,27,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,2,0,reconstructed_from_surviving_pairs_csv
+SB0848,राधे व्रजराजसुता,Sanskrit,Kalyan,Kalyan,26,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Kalyan,2,0,reconstructed_from_surviving_pairs_csv
+SB0849,गोपाल बालकृष्ण,Sanskrit,Kalyan,Kalyan,29,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,2,0,reconstructed_from_surviving_pairs_csv
+SB0850,कान्तारमणोहर कृष्ण,Sanskrit,Kalyan,Kalyan,26,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,2,0,reconstructed_from_surviving_pairs_csv
+SB0851,श्रीराधावल्लभो जयति,Sanskrit,Kalyan,Kalyan,28,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,2,0,reconstructed_from_surviving_pairs_csv
+SB0852,नित्यानन्द प्रबोदय,Sanskrit,Todi,Todi,28,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0853,गौराङ्ग दयामय,Sanskrit,Todi,Todi,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0854,राधे व्रजेश्वरी शरणम्,Sanskrit,Todi,Todi,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0855,गोविन्द दीनबन्धो,Sanskrit,Todi,Todi,24,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0856,दीननाथ शरणं मम,Sanskrit,Todi,Todi,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0857,हरे नन्दनन्दन,Sanskrit,Todi,Todi,28,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0858,राधिके हृदयेश्वरि,Sanskrit,Todi,Todi,22,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0859,शरणं मे माधव,Sanskrit,Todi,Todi,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0860,मम जीवन कृष्णाय,Sanskrit,Todi,Todi,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0861,दयालु नृसिंहदेव,Sanskrit,Todi,Todi,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0862,भक्तवत्सल गोपाल,Sanskrit,Todi,Todi,25,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0863,राधे रमणीश्वरि,Sanskrit,Todi,Todi,24,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0864,प्राणेश्वर श्यामसुन्दर,Sanskrit,Todi,Todi,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0865,दामोदर करुणाकर,Sanskrit,Todi,Todi,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0866,शरणं व्रजवल्लभ,Sanskrit,Todi,Todi,26,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0867,कंसरि वसुदेवनन्दन,Sanskrit,Todi,Todi,26,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0868,व्रजनाथ वासुदेव,Sanskrit,Todi,Todi,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0869,गिरिधर लीलाधर,Sanskrit,Todi,Todi,24,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0870,मधुसूदन मम नाथ,Sanskrit,Todi,Todi,24,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0871,करुणासगर नारायण,Sanskrit,Todi,Todi,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0872,घनश्याम सुन्दरश्याम,Sanskrit,Todi,Todi,22,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0873,राधे मम स्वामिनी,Sanskrit,Todi,Todi,26,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0874,ब्रजेन्द्रनन्दन कृष्ण,Sanskrit,Todi,Todi,24,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0875,श्रीराधे रसिकेश्वरि,Sanskrit,Todi,Todi,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0876,श्यामसुन्दर दयासिंधुः,Sanskrit,Todi,Todi,24,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,2,0,reconstructed_from_surviving_pairs_csv
+SB0877,राधे श्याम चरण शरण,Hindi,Bilawal,Bilawal,24,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,1,0,reconstructed_from_surviving_pairs_csv
+SB0878,गोविंद दीन दयालु,Hindi,Todi,Todi,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,1,0,reconstructed_from_surviving_pairs_csv
+SB0879,निताई गुणे हरि नामे,Bengali,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0880,श्रीराधे माझी प्राणेश्वरी,Hindi,Bhairavi,Bhairavi,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,1,0,reconstructed_from_surviving_pairs_csv
+SB0881,व्रजवधूवल्लभ राधा,Sanskrit,Kalyan,Kalyan,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,1,0,reconstructed_from_surviving_pairs_csv
+SB0882,श्यामा मोरी प्यारी,Hindi,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,1,0,reconstructed_from_surviving_pairs_csv
+SB0883,हे गौरांग दयामय,Bengali,Bilawal,Bilawal,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,1,0,reconstructed_from_surviving_pairs_csv
+SB0884,राधे व्रजेश्वरी देहि दया,Sanskrit,Todi,Todi,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,1,0,reconstructed_from_surviving_pairs_csv
+SB0885,गिरिधर गिरिधर गिरीधर,Hindi,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,1,0,reconstructed_from_surviving_pairs_csv
+SB0886,नामे प्रेमे हियाभरे,Bengali,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0887,श्रीश्यामसुन्दर मम नाथ,Sanskrit,Kalyan,Kalyan,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,1,0,reconstructed_from_surviving_pairs_csv
+SB0888,शरणं राधे शरणं,Sanskrit,Todi,Todi,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,1,0,reconstructed_from_surviving_pairs_csv
+SB0889,भज मन राधे नाम,Hindi,Bhairavi,Bhairavi,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,1,0,reconstructed_from_surviving_pairs_csv
+SB0890,"""गोपाल, तुम मेरे प्राण हो",Bengali,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,1,0,reconstructed_from_surviving_pairs_csv
+SB0891,करुणां कुरु मे कृष्ण,Sanskrit,Kalyan,Kalyan,25,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,1,0,reconstructed_from_surviving_pairs_csv
+SB0892,भोलेनाथ शम्भो शरणम्,Hindi,Todi,Todi,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,1,0,reconstructed_from_surviving_pairs_csv
+SB0893,व्रजसुन्दरी राधे,Sanskrit,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0894,श्याम मोहन मन मोरा,Hindi,Bilawal,Bilawal,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,1,0,reconstructed_from_surviving_pairs_csv
+SB0895,हे गोविन्द रक्षक माम्,Sanskrit,Todi,Todi,22,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,1,0,reconstructed_from_surviving_pairs_csv
+SB0896,राधा माधव रस रूप,Hindi,Asavari,Asavari,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Asavari,1,0,reconstructed_from_surviving_pairs_csv
+SB0897,नन्दलाल घनश्याम,Hindi,Bilawal,Bilawal,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0898,जयहो नित्यानन्द,Hindi,Bilawal,Bilawal,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,1,0,reconstructed_from_surviving_pairs_csv
+SB0899,कृष्ण वासुदेव देवकीनन्दन,Sanskrit,Kalyan,Kalyan,24,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,1,0,reconstructed_from_surviving_pairs_csv
+SB0900,রাধে রাধে মন বলে,Bengali,Bilawal,Bilawal,22,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0901,घनश्याम मुरारी,Hindi,Todi,Todi,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,1,0,reconstructed_from_surviving_pairs_csv
+SB0902,हरि नारायण हरि,Hindi,Bilawal,Bilawal,24,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,1,0,reconstructed_from_surviving_pairs_csv
+SB0903,राधे राधे वन्दे त्वाम्,Sanskrit,Kalyan,Kalyan,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,1,0,reconstructed_from_surviving_pairs_csv
+SB0904,गौरांग का नाम ही प्रेम का नाम है,Bengali,Todi,Todi,22,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,1,0,reconstructed_from_surviving_pairs_csv
+SB0905,शरणं व्रजराजसुते,Sanskrit,Todi,Todi,22,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,1,0,reconstructed_from_surviving_pairs_csv
+SB0906,श्रीराधे कृष्ण प्राणाधीश,Hindi,Bhairavi,Bhairavi,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,1,0,reconstructed_from_surviving_pairs_csv
+SB0907,जय जय राधा रमण,Hindi,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,1,0,reconstructed_from_surviving_pairs_csv
+SB0908,नाम सकीर्तनं जय,Sanskrit,Kalyan,Kalyan,25,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,1,0,reconstructed_from_surviving_pairs_csv
+SB0909,व्रजेश्वरी मम जीवनम्,Sanskrit,Kalyan,Kalyan,22,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Kalyan,1,0,reconstructed_from_surviving_pairs_csv
+SB0910,राधे श्याम मोहन,Hindi,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,1,0,reconstructed_from_surviving_pairs_csv
+SB0911,ब्रज ग्वाला नन्दलाल,Hindi,Bilawal,Bilawal,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0912,हे निताई कृपा करो,Bengali,Todi,Todi,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,1,0,reconstructed_from_surviving_pairs_csv
+SB0913,भज राधे व्रजबाला,Hindi,Bhairavi,Bhairavi,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,1,0,reconstructed_from_surviving_pairs_csv
+SB0914,श्रीकृष्ण शरणम मम,Sanskrit,Kalyan,Kalyan,25,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,1,0,reconstructed_from_surviving_pairs_csv
+SB0915,घनश्याम सुंदर गोकुलनंदन,Hindi,Bilawal,Bilawal,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,1,0,reconstructed_from_surviving_pairs_csv
+SB0916,राधे तुम ही आराध्या,Hindi,Todi,Todi,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,1,0,reconstructed_from_surviving_pairs_csv
+SB0917,ब्रज के कानाई मेरे प्राण,Bengali,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,1,0,reconstructed_from_surviving_pairs_csv
+SB0918,गोविन्द वल्लभ,Sanskrit,Todi,Todi,22,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,1,0,reconstructed_from_surviving_pairs_csv
+SB0919,करुणासगर दयामय,Hindi,Bilawal,Bilawal,27,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0920,राधे व्रजसुन्दरी वन्दे,Sanskrit,Todi,Todi,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,1,0,reconstructed_from_surviving_pairs_csv
+SB0921,हरी हरी नाम लो,Bengali,Bilawal,Bilawal,22,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,1,0,reconstructed_from_surviving_pairs_csv
+SB0922,श्रीव्रजधाम स्मरामि,Sanskrit,Bhairavi,Bhairavi,24,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,1,0,reconstructed_from_surviving_pairs_csv
+SB0923,शंभो शंकर शरणम्,Hindi,Kalyan,Kalyan,25,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,1,0,reconstructed_from_surviving_pairs_csv
+SB0924,भज नित्यानन्द प्रबो,Bengali,Bilawal,Bilawal,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0925,भज राधेश्याम नाम,Hindi,Todi,Todi,22,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,1,0,reconstructed_from_surviving_pairs_csv
+SB0926,वन्दे राधा गोविन्दौ,Sanskrit,Bhairavi,Bhairavi,25,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0927,राधे व्रजधाम वसति,Hindi,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,rule_unique,0.9,,0,0,reconstructed_from_surviving_pairs_csv
+SB0928,जय नंदलाला श्याम,Hindi,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0929,गौरा दया अमर प्राण,Bengali,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0930,श्रीराधे मम शरणं,Sanskrit,Bhairavi,Bhairavi,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0931,शरणं कृष्ण माधव,Sanskrit,Todi,Todi,22,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,0,0,reconstructed_from_surviving_pairs_csv
+SB0932,भज राधे गिरिधरि नाम,Sanskrit,Kalyan,Kalyan,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,0,0,reconstructed_from_surviving_pairs_csv
+SB0933,श्याम मोहन आयो रे,Hindi,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0934,हे गोपाल दीनानाथ,Hindi,Todi,Todi,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,0,0,reconstructed_from_surviving_pairs_csv
+SB0935,राधे श्याम प्रेमधारा,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0936,करुणासिंधो दामोदर,Hindi,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0937,श्रीश्यामसुन्दर वन्दे,Sanskrit,Kalyan,Kalyan,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,0,0,reconstructed_from_surviving_pairs_csv
+SB0938,राधा रासेश्वरी जय,Hindi,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0939,हरे कृष्ण हरे नाथ,Hindi,Bilawal,Bilawal,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0940,व्रजाधीश वासुदेव,Sanskrit,Kalyan,Kalyan,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,0,0,reconstructed_from_surviving_pairs_csv
+SB0941,शंभो शंकर देवदेव,Hindi,Todi,Todi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,0,0,reconstructed_from_surviving_pairs_csv
+SB0942,मेरे निताई दया-सगर,Bengali,Bilawal,Bilawal,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0943,राधे नाम लेकर जीऊँ,Hindi,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0944,वन्दे राधावल्लभं,Sanskrit,Kalyan,Kalyan,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,0,0,reconstructed_from_surviving_pairs_csv
+SB0945,भोलानाथ त्रिपुरारी,Hindi,Todi,Todi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,0,0,reconstructed_from_surviving_pairs_csv
+SB0946,शरणं व्रजांगना राधे,Sanskrit,Todi,Todi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,0,0,reconstructed_from_surviving_pairs_csv
+SB0947,घनश्याम सुंदरलाल,Hindi,Bilawal,Bilawal,19,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0948,राधे करुणा कर,Sanskrit,Kalyan,Kalyan,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,0,0,reconstructed_from_surviving_pairs_csv
+SB0949,हे गौर हरि दया करो,Bengali,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0950,जय जय वृन्दावन धाम,Hindi,Bilawal,Bilawal,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0951,कृपामय नन्दकिशोर,Sanskrit,Kalyan,Kalyan,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,0,0,reconstructed_from_surviving_pairs_csv
+SB0952,राधा राधा जप मन,Hindi,Todi,Todi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,0,0,reconstructed_from_surviving_pairs_csv
+SB0953,व्रजे वसति राधिका,Sanskrit,Asavari,Asavari,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0954,गिरिधर लाल दयामय,Bengali,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0955,गोवर्धनधारी श्याम,Hindi,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0956,नाथ हरे नारायण,Hindi,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0957,राधे रमणी रानी,Hindi,Bhairavi,Bhairavi,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0958,नामप्रभो मंगलं,Sanskrit,Kalyan,Kalyan,24,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,0,0,reconstructed_from_surviving_pairs_csv
+SB0959,श्याम तुम ही प्राण,Bengali,Bilawal,Bilawal,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0960,गिरिधर मुरारी दीनबन्धो,Hindi,Bilawal,Bilawal,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0961,व्रजवधूवल्लभसुन्दर,Sanskrit,Bilawal,Bilawal,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0962,भज नित्यानन्द नाम,Hindi,Todi,Todi,22,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,0,0,reconstructed_from_surviving_pairs_csv
+SB0963,करुणाकर गिरिधर,Hindi,Bhairavi,Bhairavi,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0964,श्रीश्यामसुन्दर शरणम्,Sanskrit,Kalyan,Kalyan,17,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,0,0,reconstructed_from_surviving_pairs_csv
+SB0965,हरि नाम जीवन प्राण,Bengali,Bilawal,Bilawal,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0966,राधे रासविहारिणि,Sanskrit,Todi,Todi,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,0,0,reconstructed_from_surviving_pairs_csv
+SB0967,नाथ नंदघनश्याम,Hindi,Bilawal,Bilawal,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0968,ब्रह्मानन्दं गोविन्दं,Sanskrit,Kalyan,Kalyan,24,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,0,0,reconstructed_from_surviving_pairs_csv
+SB0969,श्यामा श्याम व्रजेश्वरी,Hindi,Bhairavi,Bhairavi,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0970,गौर हरि बोल,Bengali,Bilawal,Bilawal,23,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0971,प्रसन्नो मे दामोदर,Sanskrit,Todi,Todi,20,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,0,0,reconstructed_from_surviving_pairs_csv
+SB0972,भूतेश शंकर देव,Hindi,Todi,Todi,18,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,0,0,reconstructed_from_surviving_pairs_csv
+SB0973,राधा दयिता माधव,Sanskrit,Kalyan,Kalyan,22,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,0,0,reconstructed_from_surviving_pairs_csv
+SB0974,नंदकुमार गिरिधर,Hindi,Bilawal,Bilawal,24,long,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0975,ब्रजेन्द्रनन्दन शरणं मम,Sanskrit,Asavari,Asavari,22,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0976,राधे नाम लेकर जीता हूँ,Bengali,Bilawal,Bilawal,21,long,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0977,राधे शरणम् देहि,Hindi,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0978,नंदलाला मोर,Hindi,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0979,भक्तवत्सल गोपाल,Sanskrit,Bilawal,Bilawal,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0980,ब्रज-धाम वन्दे,Sanskrit,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0981,गोविंद दीनदयाल,Hindi,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bilawal,0,0,reconstructed_from_surviving_pairs_csv
+SB0982,श्रीराधे प्रकाशय,Sanskrit,Kalyan,Kalyan,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,0,0,reconstructed_from_surviving_pairs_csv
+SB0983,माधव करुणासिंधो,Sanskrit,Kalyan,Kalyan,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,0,0,reconstructed_from_surviving_pairs_csv
+SB0984,राधा-माधव नाम,Hindi,Kalyan,Kalyan,16,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,0,0,reconstructed_from_surviving_pairs_csv
+SB0985,व्रजेश्वरी राधे,Sanskrit,Kalyan,Kalyan,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,0,0,reconstructed_from_surviving_pairs_csv
+SB0986,शरणं नाथ कृष्ण,Hindi,Kalyan,Kalyan,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kalyan,0,0,reconstructed_from_surviving_pairs_csv
+SB0987,राधे रस बरस,Hindi,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0988,गोवर्धनधर श्याम,Hindi,Bilawal,Bilawal,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0989,गउर नाम अमृत,Bengali,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0990,राधे वन्दे व्रजे,Sanskrit,Bilawal,Bilawal,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0991,हरी बोल निताई,Bengali,Bilawal,Bilawal,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Khamaj,0,0,reconstructed_from_surviving_pairs_csv
+SB0992,भज मन राधे,Hindi,Bhairavi,Bhairavi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0993,दीननाथ दामोदर,Hindi,Bhairavi,Bhairavi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0994,राधिका शरणं,Sanskrit,Bhairavi,Bhairavi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0995,करुणा-कटाक्षं,Sanskrit,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0996,श्याम प्राणवल्लभ,Hindi,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+profile_repair,0.5,Asavari,0,0,reconstructed_from_surviving_pairs_csv
+SB0997,शंभो शंकराय,Hindi,Bhairav,Bhairav,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bhairav,0,0,reconstructed_from_surviving_pairs_csv
+SB0998,प्रणमामि भैरव,Sanskrit,Bhairav,Bhairav,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bhairav,0,0,reconstructed_from_surviving_pairs_csv
+SB0999,भावार्थेश्वर,Sanskrit,Bhairav,Bhairav,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bhairav,0,0,reconstructed_from_surviving_pairs_csv
+SB1000,हर हर भोले,Hindi,Bhairav,Bhairav,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bhairav,0,0,reconstructed_from_surviving_pairs_csv
+SB1001,प्रभो देवानाथ,Hindi,Bhairav,Bhairav,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bhairav,0,0,reconstructed_from_surviving_pairs_csv
+SB1002,व्रजेश नंदनं,Sanskrit,Bhairavi,Bhairavi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bhairavi,0,0,reconstructed_from_surviving_pairs_csv
+SB1003,राधे मम जीवनम्,Sanskrit,Bhairavi,Bhairavi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bhairavi,0,0,reconstructed_from_surviving_pairs_csv
+SB1004,दयाल श्यामा,Hindi,Bhairavi,Bhairavi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bhairavi,0,0,reconstructed_from_surviving_pairs_csv
+SB1005,मोहन मुरारी,Hindi,Bhairavi,Bhairavi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bhairavi,0,0,reconstructed_from_surviving_pairs_csv
+SB1006,हरे नाम रस,Bengali,Bhairavi,Bhairavi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Bhairavi,0,0,reconstructed_from_surviving_pairs_csv
+SB1007,राधे शरणं मम,Hindi,Todi,Todi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,0,0,reconstructed_from_surviving_pairs_csv
+SB1008,नामप्रिय श्याम,Hindi,Todi,Todi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,0,0,reconstructed_from_surviving_pairs_csv
+SB1009,करुणामय हरे,Sanskrit,Todi,Todi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,0,0,reconstructed_from_surviving_pairs_csv
+SB1010,वन्दे राधिका,Sanskrit,Todi,Todi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,0,0,reconstructed_from_surviving_pairs_csv
+SB1011,गोपाल शरणम्,Hindi,Todi,Todi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original+melody_repair,1.0,Todi,0,0,reconstructed_from_surviving_pairs_csv
+SB1012,राधाप्रेम-धारा,Hindi,Kafi,Kafi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kafi,0,0,reconstructed_from_surviving_pairs_csv
+SB1013,निताई नाम लो,Bengali,Kafi,Kafi,14,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kafi,0,0,reconstructed_from_surviving_pairs_csv
+SB1014,गोकुल चन्द,Hindi,Kafi,Kafi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kafi,0,0,reconstructed_from_surviving_pairs_csv
+SB1015,श्री व्रज वन्दे,Sanskrit,Kafi,Kafi,10,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kafi,0,0,reconstructed_from_surviving_pairs_csv
+SB1016,श्याम सुन्दर,Hindi,Kafi,Kafi,12,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Kafi,0,0,reconstructed_from_surviving_pairs_csv
+SB1017,वासुदेवं भज,Sanskrit,Marwa,Marwa,13,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Marwa,0,0,reconstructed_from_surviving_pairs_csv
+SB1018,राधे हृदयेश्वरी,Sanskrit,Marwa,Marwa,10,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Marwa,0,0,reconstructed_from_surviving_pairs_csv
+SB1019,प्रभो माधव,Hindi,Marwa,Marwa,10,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Marwa,0,0,reconstructed_from_surviving_pairs_csv
+SB1020,दीनबंधु हरि,Hindi,Marwa,Marwa,9,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Marwa,0,0,reconstructed_from_surviving_pairs_csv
+SB1021,घनश्याम देव,Sanskrit,Marwa,Marwa,10,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Marwa,0,0,reconstructed_from_surviving_pairs_csv
+SB1022,श्री राधे वन्दे,Sanskrit,Poorvi,Poorvi,15,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Poorvi,0,0,reconstructed_from_surviving_pairs_csv
+SB1023,हरि नाम शरणम्,Hindi,Poorvi,Poorvi,10,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Poorvi,0,0,reconstructed_from_surviving_pairs_csv
+SB1024,राधे माधव जय,Hindi,Poorvi,Poorvi,10,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Poorvi,0,0,reconstructed_from_surviving_pairs_csv
+SB1025,नाथ व्रजेश,Sanskrit,Poorvi,Poorvi,10,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Poorvi,0,0,reconstructed_from_surviving_pairs_csv
+SB1026,गौरांगो दयामय,Bengali,Poorvi,Poorvi,11,medium,Devanagari+Latin (Sargam); lyric unavailable,0,original,1.0,Poorvi,0,0,reconstructed_from_surviving_pairs_csv
